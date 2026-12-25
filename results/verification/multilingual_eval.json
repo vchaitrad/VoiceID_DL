@@ -1,0 +1,655 @@
+{
+  "report": {
+    "n_clips": 48,
+    "exact_set_accuracy_overall": 0.0625,
+    "exact_set_accuracy_multilingual": 0.027777777777777776,
+    "single_language_false_multilingual_rate": 0.0,
+    "single_correct_not_forced_multilingual": 0.16666666666666666,
+    "segment_level_accuracy_overall": 0.0798611111111111,
+    "by_kind": [
+      {
+        "kind": "pair",
+        "exact_set_accuracy": 0.03333333333333333,
+        "segment_acc": 0.11666666666666667,
+        "n": 30
+      },
+      {
+        "kind": "single",
+        "exact_set_accuracy": 0.16666666666666666,
+        "segment_acc": 0.0,
+        "n": 12
+      },
+      {
+        "kind": "triple",
+        "exact_set_accuracy": 0.0,
+        "segment_acc": 0.05555555555555555,
+        "n": 6
+      }
+    ]
+  },
+  "rows": [
+    {
+      "file": "pair_Kannada_English_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_English_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "English"
+      ],
+      "pred_langs": [
+        "English"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.5,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_English_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "English"
+      ],
+      "pred_langs": [
+        "Hindi",
+        "English"
+      ],
+      "exact_set": true,
+      "segment_acc": 0.5,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_English_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Tamil_English_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Tamil",
+        "English"
+      ],
+      "pred_langs": [
+        "English"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.5,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Tamil_English_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Tamil",
+        "English"
+      ],
+      "pred_langs": [
+        "Tamil"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.5,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Telugu_English_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Telugu",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Telugu_English_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Telugu",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Marathi_English_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Marathi",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Marathi_English_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Marathi",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Hindi_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Hindi"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Hindi_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Hindi"
+      ],
+      "pred_langs": [
+        "Telugu"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Tamil_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Tamil"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Tamil_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Tamil"
+      ],
+      "pred_langs": [
+        "Marathi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Telugu_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Telugu"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Telugu_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Telugu"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Marathi_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Marathi"
+      ],
+      "pred_langs": [
+        "Kannada"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Kannada_Marathi_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Kannada",
+        "Marathi"
+      ],
+      "pred_langs": [
+        "Telugu"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_Tamil_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "Tamil"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.5,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_Tamil_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "Tamil"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_Telugu_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "Telugu"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_Telugu_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "Telugu"
+      ],
+      "pred_langs": [
+        "Marathi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_Marathi_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "Marathi"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Hindi_Marathi_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Hindi",
+        "Marathi"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Tamil_Telugu_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Tamil",
+        "Telugu"
+      ],
+      "pred_langs": [
+        "Tamil"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.5,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Tamil_Telugu_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Tamil",
+        "Telugu"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Tamil_Marathi_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Tamil",
+        "Marathi"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Tamil_Marathi_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Tamil",
+        "Marathi"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Telugu_Marathi_0.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Telugu",
+        "Marathi"
+      ],
+      "pred_langs": [
+        "Telugu"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.5,
+      "n_segments": 2
+    },
+    {
+      "file": "pair_Telugu_Marathi_1.wav",
+      "kind": "pair",
+      "true_langs": [
+        "Telugu",
+        "Marathi"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 2
+    },
+    {
+      "file": "triple_Kannada_Hindi_English_0.wav",
+      "kind": "triple",
+      "true_langs": [
+        "Kannada",
+        "Hindi",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 3
+    },
+    {
+      "file": "triple_Kannada_Hindi_English_1.wav",
+      "kind": "triple",
+      "true_langs": [
+        "Kannada",
+        "Hindi",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 3
+    },
+    {
+      "file": "triple_Tamil_Telugu_English_0.wav",
+      "kind": "triple",
+      "true_langs": [
+        "Tamil",
+        "Telugu",
+        "English"
+      ],
+      "pred_langs": [
+        "Telugu"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.3333333333333333,
+      "n_segments": 3
+    },
+    {
+      "file": "triple_Tamil_Telugu_English_1.wav",
+      "kind": "triple",
+      "true_langs": [
+        "Tamil",
+        "Telugu",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 3
+    },
+    {
+      "file": "triple_Marathi_Hindi_English_0.wav",
+      "kind": "triple",
+      "true_langs": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ],
+      "pred_langs": [],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 3
+    },
+    {
+      "file": "triple_Marathi_Hindi_English_1.wav",
+      "kind": "triple",
+      "true_langs": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 3
+    },
+    {
+      "file": "single_Kannada_0.wav",
+      "kind": "single",
+      "true_langs": [
+        "Kannada"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Kannada_1.wav",
+      "kind": "single",
+      "true_langs": [
+        "Kannada"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Hindi_0.wav",
+      "kind": "single",
+      "true_langs": [
+        "Hindi"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": true,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Hindi_1.wav",
+      "kind": "single",
+      "true_langs": [
+        "Hindi"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": true,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Tamil_0.wav",
+      "kind": "single",
+      "true_langs": [
+        "Tamil"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Tamil_1.wav",
+      "kind": "single",
+      "true_langs": [
+        "Tamil"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Telugu_0.wav",
+      "kind": "single",
+      "true_langs": [
+        "Telugu"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Telugu_1.wav",
+      "kind": "single",
+      "true_langs": [
+        "Telugu"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Marathi_0.wav",
+      "kind": "single",
+      "true_langs": [
+        "Marathi"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_Marathi_1.wav",
+      "kind": "single",
+      "true_langs": [
+        "Marathi"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_English_0.wav",
+      "kind": "single",
+      "true_langs": [
+        "English"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    },
+    {
+      "file": "single_English_1.wav",
+      "kind": "single",
+      "true_langs": [
+        "English"
+      ],
+      "pred_langs": [
+        "Hindi"
+      ],
+      "exact_set": false,
+      "segment_acc": 0.0,
+      "n_segments": 1
+    }
+  ]
+}

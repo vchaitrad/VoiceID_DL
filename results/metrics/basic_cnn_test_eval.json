@@ -1,0 +1,86 @@
+{
+  "model": "basic_cnn",
+  "val_best_macro_f1_ckpt": 0.19106155446820847,
+  "test_accuracy_recording": 0.20365926814637073,
+  "test_macro_precision": 0.19083951417175957,
+  "test_macro_recall": 0.17557512939443637,
+  "test_macro_f1": 0.1627280039527616,
+  "test_weighted_precision": 0.19957528678531816,
+  "test_weighted_recall": 0.20365926814637073,
+  "test_weighted_f1": 0.18582049365972328,
+  "test_balanced_accuracy": 0.17557512939443637,
+  "test_top2_accuracy": 0.48680263947210556,
+  "test_confusion_matrix": [
+    [
+      210,
+      3,
+      27,
+      1,
+      597
+    ],
+    [
+      53,
+      12,
+      82,
+      25,
+      246
+    ],
+    [
+      207,
+      8,
+      189,
+      36,
+      151
+    ],
+    [
+      111,
+      13,
+      79,
+      13,
+      256
+    ],
+    [
+      137,
+      45,
+      562,
+      16,
+      255
+    ]
+  ],
+  "per_language": {
+    "Kannada": {
+      "precision": 0.2924791086350975,
+      "recall": 0.25059665871121717,
+      "f1-score": 0.2699228791773779,
+      "support": 838.0
+    },
+    "Hindi": {
+      "precision": 0.14814814814814814,
+      "recall": 0.028708133971291867,
+      "f1-score": 0.04809619238476954,
+      "support": 418.0
+    },
+    "Tamil": {
+      "precision": 0.2012779552715655,
+      "recall": 0.3197969543147208,
+      "f1-score": 0.24705882352941178,
+      "support": 591.0
+    },
+    "Telugu": {
+      "precision": 0.14285714285714285,
+      "recall": 0.02754237288135593,
+      "f1-score": 0.046181172291296625,
+      "support": 472.0
+    },
+    "Marathi": {
+      "precision": 0.16943521594684385,
+      "recall": 0.2512315270935961,
+      "f1-score": 0.20238095238095238,
+      "support": 1015.0
+    }
+  },
+  "param_count": 93509,
+  "model_size_mb": 0.3634462356567383,
+  "inference_latency_sec_per_segment": 0.0003721080720424652,
+  "n_test_recordings": 3334
+}

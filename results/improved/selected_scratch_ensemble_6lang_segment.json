@@ -1,0 +1,104 @@
+{
+  "selected_by": "fleurs_validation_macro_f1_only",
+  "labels": [
+    "Kannada",
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Marathi",
+    "English"
+  ],
+  "langs": [
+    "Kannada",
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Marathi",
+    "English"
+  ],
+  "components": [
+    {
+      "name": "ECAPA-v7-segment-multilingual",
+      "type": "ecapa",
+      "weight": 1.0,
+      "checkpoint": "experiments/ecapa_tdnn_scratch/v7_segment_multilingual/checkpoints/best_checkpoint.pt",
+      "val_macro_f1": 0.6925750625747048
+    }
+  ],
+  "validation_bias": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "validation_metrics": {
+    "loss": 0.8210525132478066,
+    "accuracy": 0.7040337711069419,
+    "macro_precision": 0.7237611070296087,
+    "macro_recall": 0.7218008349864239,
+    "macro_f1": 0.6926156293770948,
+    "balanced_accuracy": 0.7218008349864239,
+    "per_language_recall": {
+      "Kannada": 0.5760869565217391,
+      "Hindi": 0.7740585774058577,
+      "Tamil": 0.6949602122015915,
+      "Telugu": 0.9228295819935691,
+      "Marathi": 0.36794582392776526,
+      "English": 0.9949238578680203
+    },
+    "confusion_matrix": [
+      [
+        212,
+        29,
+        7,
+        102,
+        14,
+        4
+      ],
+      [
+        6,
+        185,
+        3,
+        9,
+        28,
+        8
+      ],
+      [
+        29,
+        10,
+        262,
+        54,
+        13,
+        9
+      ],
+      [
+        3,
+        2,
+        2,
+        287,
+        2,
+        15
+      ],
+      [
+        17,
+        135,
+        3,
+        52,
+        163,
+        73
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        392
+      ]
+    ],
+    "n": 2132
+  },
+  "note": "Segment/multilingual-focused ECAPA trained from scratch on short crops + synthetic code-switched windows (train-only). v6 remains primary single-language model."
+}

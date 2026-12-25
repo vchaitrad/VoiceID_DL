@@ -1,0 +1,19 @@
+{
+  "selection": "validation macro-F1 only (official FLEURS validation split, 1738 recordings)",
+  "variant": "blend_se_full_0.4_fit_bias",
+  "components": [
+    {"name": "ECAPA_TDNN_v1", "checkpoint": "experiments/ecapa_tdnn_scratch/full/checkpoints/best_checkpoint.pt", "weight": 0.3, "params": 3469485},
+    {"name": "ECAPA_TDNN_v2", "checkpoint": "experiments/ecapa_tdnn_scratch/v2_regularized/checkpoints/best_checkpoint.pt", "weight": 0.3, "params": 3469485},
+    {"name": "SE_ResNet34_full", "checkpoint": "experiments/se_resnet34_scratch/full_sqrt/checkpoints/best_checkpoint.pt", "weight": 0.4, "params": 21448317}
+  ],
+  "validation_bias": [0.126, -0.529, -0.121, -0.734, 1.258],
+  "labels": ["Kannada", "Hindi", "Tamil", "Telugu", "Marathi"],
+  "validation_metrics": {
+    "accuracy": 0.6634062140391255,
+    "macro_f1": 0.6638393976785666,
+    "balanced_accuracy": 0.657439062802531,
+    "per_language_recall": {"Kannada": 0.7636, "Hindi": 0.5649, "Tamil": 0.6817, "Telugu": 0.6495, "Marathi": 0.6275}
+  },
+  "feature_pipeline": "80-bin log-mel, sr=16000, 25ms window, 10ms hop, log(mel+1e-6), per-utterance active-frame CMVN (std floor 0.5), max 3000 frames (30s)",
+  "notes": "All components trained entirely from scratch on FLEURS train; no pretrained speech models or features. Class-prior bias fitted only on validation macro-F1. Official test split not used for selection in this phase."
+}

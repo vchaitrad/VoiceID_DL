@@ -1,0 +1,35 @@
+early stopping at epoch 7
+early stopping at epoch 7
+early stopping at epoch 9
+early stopping at epoch 6
+early stopping at epoch 6
+early stopping at epoch 8
+early stopping at epoch 7
+early stopping at epoch 10
+early stopping at epoch 14
+early stopping at epoch 6
+early stopping at epoch 12
+early stopping at epoch 5
+early stopping at epoch 6
+early stopping at epoch 7
+early stopping at epoch 10
+{'deep_cnn_best': {'lr': 0.0015572646457072334, 'dropout': 0.36761755652284445, 'weight_decay': 3.4933547626892014e-05, 'batch_size': 16, 'n_blocks': 4, 'base_filters': 32}, 'deep_cnn_best_value': 0.3161727444216686, 'cnn_bilstm_attention_best': {'lr': 0.0015975127151709539, 'dropout': 0.2714705269556991, 'weight_decay': 2.9604170287205123e-05, 'batch_size': 32, 'lstm_hidden': 64, 'lstm_layers': 2}, 'cnn_bilstm_attention_best_value': 0.2169153009681335}
+
+[I 2026-12-24 11:03:00,043] A new study created in memory with name: deep_cnn_tuning
+[I 2026-12-24 11:14:03,401] Trial 0 finished with value: 0.2951822680455636 and parameters: {'lr': 0.0015432948265524955, 'dropout': 0.4228489904271961, 'weight_decay': 0.00010025959358215262, 'batch_size': 32, 'n_blocks': 5, 'base_filters': 48}. Best is trial 0 with value: 0.2951822680455636.
+[I 2026-12-24 11:25:08,097] Trial 1 finished with value: 0.2791531339240842 and parameters: {'lr': 0.00022734891672814684, 'dropout': 0.3713487750249467, 'weight_decay': 0.00018405331102677193, 'batch_size': 32, 'n_blocks': 5, 'base_filters': 48}. Best is trial 0 with value: 0.2951822680455636.
+[I 2026-12-24 11:33:42,316] Trial 2 finished with value: 0.3161727444216686 and parameters: {'lr': 0.0015572646457072334, 'dropout': 0.36761755652284445, 'weight_decay': 3.4933547626892014e-05, 'batch_size': 16, 'n_blocks': 4, 'base_filters': 32}. Best is trial 2 with value: 0.3161727444216686.
+[I 2026-12-24 11:43:35,400] Trial 3 finished with value: 0.30329668882147875 and parameters: {'lr': 0.0003237239831019791, 'dropout': 0.49480331228422486, 'weight_decay': 0.0020918925584298424, 'batch_size': 16, 'n_blocks': 5, 'base_filters': 48}. Best is trial 2 with value: 0.3161727444216686.
+[I 2026-12-24 11:57:56,688] Trial 4 finished with value: 0.22078811595076475 and parameters: {'lr': 0.0004925641949734823, 'dropout': 0.4590307567002092, 'weight_decay': 5.927724097938653e-05, 'batch_size': 16, 'n_blocks': 3, 'base_filters': 32}. Best is trial 2 with value: 0.3161727444216686.
+[I 2026-12-24 12:05:43,803] Trial 5 finished with value: 0.18573233028792518 and parameters: {'lr': 0.00035966113340362376, 'dropout': 0.3151193931366448, 'weight_decay': 0.0005511145333260037, 'batch_size': 32, 'n_blocks': 3, 'base_filters': 48}. Best is trial 2 with value: 0.3161727444216686.
+[I 2026-12-24 12:14:38,412] Trial 6 finished with value: 0.2940273196217944 and parameters: {'lr': 0.00012800166692558261, 'dropout': 0.24011073540309974, 'weight_decay': 4.1336129608694456e-05, 'batch_size': 16, 'n_blocks': 5, 'base_filters': 32}. Best is trial 2 with value: 0.3161727444216686.
+[I 2026-12-24 12:25:52,254] Trial 7 finished with value: 0.2709016834280743 and parameters: {'lr': 0.0005216325643388103, 'dropout': 0.24562117906060793, 'weight_decay': 6.668321130876778e-05, 'batch_size': 32, 'n_blocks': 5, 'base_filters': 48}. Best is trial 2 with value: 0.3161727444216686.
+[I 2026-12-24 12:25:52,266] A new study created in memory with name: cnn_bilstm_attention_tuning
+[I 2026-12-24 12:34:18,830] Trial 0 finished with value: 0.20836228283481004 and parameters: {'lr': 0.0001849032027627535, 'dropout': 0.36518917335723655, 'weight_decay': 0.0045285033097081494, 'batch_size': 32, 'lstm_hidden': 64, 'lstm_layers': 1}. Best is trial 0 with value: 0.20836228283481004.
+[I 2026-12-24 12:46:26,066] Trial 1 finished with value: 0.1881916505936368 and parameters: {'lr': 0.00012282452469373762, 'dropout': 0.2938287466932298, 'weight_decay': 0.003588830797807035, 'batch_size': 32, 'lstm_hidden': 64, 'lstm_layers': 1}. Best is trial 0 with value: 0.20836228283481004.
+[I 2026-12-24 12:51:24,077] Trial 2 finished with value: 0.21469091162134174 and parameters: {'lr': 0.00010276608181824943, 'dropout': 0.49836452968581846, 'weight_decay': 0.002170921356991048, 'batch_size': 32, 'lstm_hidden': 64, 'lstm_layers': 2}. Best is trial 2 with value: 0.21469091162134174.
+[I 2026-12-24 13:02:13,380] Trial 3 finished with value: 0.18136690698927477 and parameters: {'lr': 0.00010653314846940618, 'dropout': 0.28841947020017666, 'weight_decay': 8.819500396825904e-05, 'batch_size': 32, 'lstm_hidden': 128, 'lstm_layers': 2}. Best is trial 2 with value: 0.21469091162134174.
+[I 2026-12-24 13:12:47,988] Trial 4 finished with value: 0.18962412008345625 and parameters: {'lr': 0.0001341983939035756, 'dropout': 0.2530964877794723, 'weight_decay': 0.007811681439998869, 'batch_size': 16, 'lstm_hidden': 192, 'lstm_layers': 2}. Best is trial 2 with value: 0.21469091162134174.
+[I 2026-12-24 13:17:58,687] Trial 5 finished with value: 0.21280567038630535 and parameters: {'lr': 0.00019982678669663983, 'dropout': 0.36173090009044206, 'weight_decay': 0.00010119823661920999, 'batch_size': 32, 'lstm_hidden': 128, 'lstm_layers': 1}. Best is trial 2 with value: 0.21469091162134174.
+[I 2026-12-24 13:24:44,437] Trial 6 finished with value: 0.20666199854193038 and parameters: {'lr': 0.00022689837910305365, 'dropout': 0.2938579220221881, 'weight_decay': 0.0034171378922136786, 'batch_size': 16, 'lstm_hidden': 128, 'lstm_layers': 1}. Best is trial 2 with value: 0.21469091162134174.
+[I 2026-12-24 13:33:15,070] Trial 7 finished with value: 0.2169153009681335 and parameters: {'lr': 0.0015975127151709539, 'dropout': 0.2714705269556991, 'weight_decay': 2.9604170287205123e-05, 'batch_size': 32, 'lstm_hidden': 64, 'lstm_layers': 2}. Best is trial 7 with value: 0.2169153009681335.

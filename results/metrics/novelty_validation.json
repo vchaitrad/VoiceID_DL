@@ -1,0 +1,114 @@
+{
+  "confidence_aware": {
+    "n_val_segments": 5011,
+    "overall_acc": 0.32328876471762125,
+    "ambiguous_rate": 0.09080023947315904,
+    "confident_rate": 0.9091997605268409,
+    "acc_when_confident": 0.3362598770851624,
+    "acc_when_ambiguous": 0.1934065934065934,
+    "mean_confidence": 0.8678345183927936
+  },
+  "confidence_threshold_sweep": [
+    {
+      "threshold": 0.4,
+      "coverage": 0.9798443424466174,
+      "accuracy": 0.325050916496945
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9407303931351028,
+      "accuracy": 0.33114128128977516
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9091997605268409,
+      "accuracy": 0.3362598770851624
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.8710836160447016,
+      "accuracy": 0.3402061855670103
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.7982438635002993,
+      "accuracy": 0.34725
+    }
+  ],
+  "confusion_resolution": {
+    "ambiguous_pair_counts_top": [
+      [
+        "('Hindi', 'Telugu')",
+        95
+      ],
+      [
+        "('Tamil', 'Telugu')",
+        76
+      ],
+      [
+        "('Marathi', 'Telugu')",
+        74
+      ],
+      [
+        "('Hindi', 'Tamil')",
+        65
+      ],
+      [
+        "('Kannada', 'Telugu')",
+        32
+      ],
+      [
+        "('Hindi', 'Marathi')",
+        31
+      ],
+      [
+        "('Kannada', 'Tamil')",
+        26
+      ],
+      [
+        "('Hindi', 'Kannada')",
+        25
+      ],
+      [
+        "('Marathi', 'Tamil')",
+        16
+      ],
+      [
+        "('Kannada', 'Marathi')",
+        15
+      ]
+    ],
+    "hint_triggered_cases": 0,
+    "true_label_in_hinted_pair_rate": null,
+    "note": "Pair hint is an annotation/heuristic only; it does not override model probabilities."
+  },
+  "adaptive_preprocessing": {
+    "sample_file": null,
+    "functional_test": "skipped_no_parquet_found"
+  },
+  "adaptive_preprocessing_functional": {
+    "orig_len": 64000,
+    "trimmed_len": 53280,
+    "trim_ratio": 0.8325,
+    "orig_peak": 0.10000000149011612,
+    "norm_peak": 0.9999999403953552,
+    "trimmed_shorter": true
+  },
+  "confusion_resolution_example": {
+    "prediction": "Hindi",
+    "confidence": 0.44,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.44
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.38
+      }
+    ],
+    "reason": "low_confidence_or_margin",
+    "pair_hint": "Review Hindi vs Marathi (closely related Indo-Aryan)"
+  }
+}

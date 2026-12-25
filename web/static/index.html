@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VoiceID — Intelligent Indian Spoken Language Identification</title>
+  <meta name="description" content="VoiceID identifies spoken languages across five Indian languages and English using scratch-trained deep learning, confidence-aware analysis and experimental multilingual speech segmentation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;700&family=Noto+Sans+Kannada:wght@500;700&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Telugu:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- animated bg -->
+  <canvas id="bgParticles" class="bg-particles" aria-hidden="true"></canvas>
+  <div class="bg-mesh" aria-hidden="true"></div>
+
+  <!-- LANDING -->
+  <div id="landingPage" class="landing">
+    <nav class="nav" id="topNav">
+      <div class="nav-inner">
+        <div class="brand" id="brandHome" role="button" tabindex="0">
+          <div class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" width="44" height="44">
+              <defs><linearGradient id="logoG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient></defs>
+              <circle cx="24" cy="24" r="20" fill="url(#logoG)" opacity="0.12"/>
+              <circle cx="24" cy="24" r="20" stroke="url(#logoG)" stroke-width="2"/>
+              <rect x="11" y="20" width="2.5" height="8" rx="1.25" fill="#2563EB"><animate attributeName="height" values="8;14;8" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="20;17;20" dur="1s" repeatCount="indefinite"/></rect>
+              <rect x="16" y="16" width="2.5" height="16" rx="1.25" fill="#3B82F6"><animate attributeName="height" values="16;8;16" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="16;20;16" dur="1s" repeatCount="indefinite"/></rect>
+              <rect x="21" y="13" width="2.5" height="22" rx="1.25" fill="#0EA5E9"><animate attributeName="height" values="22;10;22" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="13;19;13" dur="0.9s" repeatCount="indefinite"/></rect>
+              <rect x="26" y="16" width="2.5" height="16" rx="1.25" fill="#3B82F6"><animate attributeName="height" values="16;22;16" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="16;13;16" dur="1.1s" repeatCount="indefinite"/></rect>
+              <rect x="31" y="20" width="2.5" height="8" rx="1.25" fill="#2563EB"><animate attributeName="height" values="8;14;8" dur="0.95s" repeatCount="indefinite"/><animate attributeName="y" values="20;17;20" dur="0.95s" repeatCount="indefinite"/></rect>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <div class="brand-name">Voice<span class="brand-accent">ID</span></div>
+            <div class="brand-sub">DEEP SPEECH AI</div>
+          </div>
+        </div>
+        <div class="nav-links" id="navLinks">
+          <a href="#languagesSection" class="nav-link" data-scroll="languagesSection">Languages</a>
+          <a href="#capabilitiesSection" class="nav-link" data-scroll="capabilitiesSection">Capabilities</a>
+          <a href="#previewSection" class="nav-link" data-scroll="previewSection">Live Preview</a>
+          <a href="#useCasesSection" class="nav-link" data-scroll="useCasesSection">Use Cases</a>
+        </div>
+        <div class="nav-actions">
+          <button class="motion-toggle" id="motionToggle" aria-pressed="true" title="Toggle motion">
+            <span class="motion-dot"></span><span class="motion-label">Motion On</span>
+          </button>
+          <button class="btn btn-primary btn-sm" id="openDashboardBtn">Open Dashboard <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero" id="heroSection">
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Research Prototype · Scratch-Trained · No Pretrained Speech Models</div>
+          <h1 class="hero-title">
+            <span class="hero-line">Every Voice. Every Language.</span>
+            <span class="hero-line gradient-text">One Intelligence.</span>
+          </h1>
+          <p class="hero-sub">VoiceID identifies spoken languages across five Indian languages and English using scratch-trained deep learning, confidence-aware analysis and experimental multilingual speech segmentation.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary btn-lg" id="startDetectingBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+              Start Detecting
+            </button>
+            <button class="btn btn-secondary btn-lg" id="exploreTechBtn">
+              Explore Technology
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="hero-stat-value" data-count="6">0</div><div class="hero-stat-label">Languages</div></div>
+            <div class="hero-stat"><div class="hero-stat-value" data-count="87.77" data-suffix="%">0%</div><div class="hero-stat-label">Test Accuracy</div></div>
+            <div class="hero-stat"><div class="hero-stat-value" data-count="3981">0</div><div class="hero-stat-label">Test Recordings</div></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-orbit">
+            <div class="orbit-ring orbit-ring-1"></div>
+            <div class="orbit-ring orbit-ring-2"></div>
+            <div class="orbit-core">
+              <div class="orbit-core-inner">
+                <svg viewBox="0 0 120 120" width="140" height="140" class="core-wave">
+                  <defs><linearGradient id="coreG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient></defs>
+                  <circle cx="60" cy="60" r="54" fill="url(#coreG)" fill-opacity="0.08" stroke="url(#coreG)" stroke-width="1.5"/>
+                  <g class="core-bars" fill="url(#coreG)">
+                    <rect x="30" y="48" width="5" height="24" rx="2.5"><animate attributeName="height" values="24;40;24" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="48;40;48" dur="1s" repeatCount="indefinite"/></rect>
+                    <rect x="40" y="40" width="5" height="40" rx="2.5"><animate attributeName="height" values="40;20;40" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="40;50;40" dur="1.1s" repeatCount="indefinite"/></rect>
+                    <rect x="50" y="32" width="5" height="56" rx="2.5"><animate attributeName="height" values="56;28;56" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="32;46;32" dur="0.9s" repeatCount="indefinite"/></rect>
+                    <rect x="60" y="36" width="5" height="48" rx="2.5"><animate attributeName="height" values="48;60;48" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="36;30;36" dur="1.2s" repeatCount="indefinite"/></rect>
+                    <rect x="70" y="32" width="5" height="56" rx="2.5"><animate attributeName="height" values="56;24;56" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="32;48;32" dur="0.85s" repeatCount="indefinite"/></rect>
+                    <rect x="80" y="40" width="5" height="40" rx="2.5"><animate attributeName="height" values="40;56;40" dur="1.05s" repeatCount="indefinite"/><animate attributeName="y" values="40;32;40" dur="1.05s" repeatCount="indefinite"/></rect>
+                  </g>
+                </svg>
+                <div class="core-label">VoiceID</div>
+                <div class="core-sub">Neural Speech Intelligence</div>
+              </div>
+            </div>
+            <!-- floating tech blocks -->
+            <div class="float-card fc-1"><div class="fc-icon blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"/><path d="m6.3 6.3 2.8 2.8"/><path d="M2 12h4"/><path d="m6.3 17.7 2.8-2.8"/><path d="M12 22v-4"/><path d="m17.7 17.7-2.8-2.8"/><path d="M22 12h-4"/><path d="m17.7 6.3-2.8 2.8"/><circle cx="12" cy="12" r="3"/></svg></div><div><div class="fc-title">Scratch-Trained</div><div class="fc-sub">ECAPA-TDNN</div></div></div>
+            <div class="float-card fc-2"><div class="fc-icon cyan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg></div><div><div class="fc-title">80-Bin Log-Mel</div><div class="fc-sub">Features</div></div></div>
+            <div class="float-card fc-3"><div class="fc-icon purple"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><div><div class="fc-title">Six Languages</div><div class="fc-sub">Supported</div></div></div>
+            <div class="float-card fc-4"><div class="fc-icon green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><div><div class="fc-title">Confidence-Aware</div><div class="fc-sub">AI</div></div></div>
+            <div class="float-card fc-5"><div class="fc-icon orange"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6"/><path d="M6 20V10"/><path d="M18 20V4"/></svg></div><div><div class="fc-title">Adaptive Audio</div><div class="fc-sub">Processing</div></div></div>
+            <div class="float-card fc-6"><div class="fc-icon teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div><div class="fc-title">Voice Activity</div><div class="fc-sub">Detection</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquees -->
+    <div class="marquee-wrap">
+      <div class="marquee fade-edges" data-direction="left" data-speed="38">
+        <div class="marquee-track">
+          <span class="marquee-item"><span class="lang-badge" style="--c:#7C3AED">ಕ</span> Kannada <span class="native">ಕನ್ನಡ</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#EA580C">ह</span> Hindi <span class="native">हिन्दी</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#0891B2">த</span> Tamil <span class="native">தமிழ்</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#2563EB">త</span> Telugu <span class="native">తెలుగు</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#DB2777">म</span> Marathi <span class="native">मराठी</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#059669">E</span> English</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#7C3AED">ಕ</span> Kannada <span class="native">ಕನ್ನಡ</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#EA580C">ह</span> Hindi <span class="native">हिन्दी</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#0891B2">த</span> Tamil <span class="native">தமிழ்</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#2563EB">త</span> Telugu <span class="native">తెలుగు</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#DB2777">म</span> Marathi <span class="native">मराठी</span></span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item"><span class="lang-badge" style="--c:#059669">E</span> English</span>
+          <span class="marquee-dot"></span>
+        </div>
+      </div>
+      <div class="marquee marquee-alt fade-edges" data-direction="right" data-speed="45">
+        <div class="marquee-track">
+          <span class="marquee-pill">100% Scratch-Trained</span>
+          <span class="marquee-pill">Deep Speech Intelligence</span>
+          <span class="marquee-pill">Six Languages</span>
+          <span class="marquee-pill">Confidence-Aware Detection</span>
+          <span class="marquee-pill">Adaptive Audio Processing</span>
+          <span class="marquee-pill">Experimental Multilingual Analysis</span>
+          <span class="marquee-pill">100% Scratch-Trained</span>
+          <span class="marquee-pill">Deep Speech Intelligence</span>
+          <span class="marquee-pill">Six Languages</span>
+          <span class="marquee-pill">Confidence-Aware Detection</span>
+          <span class="marquee-pill">Adaptive Audio Processing</span>
+          <span class="marquee-pill">Experimental Multilingual Analysis</span>
+        </div>
+      </div>
+      <div class="marquee fade-edges" data-direction="left" data-speed="52">
+        <div class="marquee-track">
+          <span class="marquee-text">Every Voice Matters</span><span class="marquee-star">✦</span>
+          <span class="marquee-text">Discover the Language Behind the Voice</span><span class="marquee-star">✦</span>
+          <span class="marquee-text">Bridging Language Barriers</span><span class="marquee-star">✦</span>
+          <span class="marquee-text">Built for Multilingual India</span><span class="marquee-star">✦</span>
+          <span class="marquee-text">Every Voice Matters</span><span class="marquee-star">✦</span>
+          <span class="marquee-text">Discover the Language Behind the Voice</span><span class="marquee-star">✦</span>
+          <span class="marquee-text">Bridging Language Barriers</span><span class="marquee-star">✦</span>
+          <span class="marquee-text">Built for Multilingual India</span><span class="marquee-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Waveform preview + language cards -->
+    <section class="section" id="previewSection">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Live Preview</div>
+          <h2 class="section-title">Hear the signal. <span class="text-blue">See the intelligence.</span></h2>
+          <p class="section-sub">An illustrative acoustic waveform preview. Real waveforms are generated from your uploaded audio inside the dashboard.</p>
+        </div>
+        <div class="preview-grid">
+          <div class="card preview-wave-card reveal">
+            <div class="card-head">
+              <div>
+                <div class="card-title">Acoustic Waveform Preview</div>
+                <div class="card-sub">Illustrative animation — actual audio rendered in Detection Studio</div>
+              </div>
+              <span class="pill pill-blue">Illustrative</span>
+            </div>
+            <div class="wave-visual" id="heroWave">
+              <div class="wave-bars" id="waveBars"></div>
+            </div>
+            <div class="wave-legend">
+              <span><span class="dot" style="background:#2563EB"></span>Energy</span>
+              <span><span class="dot" style="background:#06B6D4"></span>Speech activity</span>
+              <span><span class="dot" style="background:#CBD5E1"></span>Silence</span>
+            </div>
+          </div>
+          <div class="card preview-info-card reveal">
+            <div class="card-title">What VoiceID listens for</div>
+            <ul class="check-list">
+              <li><span class="check-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></span><div><strong>Acoustic patterns</strong><span>Scratch-learned spectral cues from 80-bin log-mel features.</span></div></li>
+              <li><span class="check-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></span><div><strong>Confidence-aware output</strong><span>Rejects ambiguous / insufficient speech instead of guessing.</span></div></li>
+              <li><span class="check-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></span><div><strong>Multilingual segmentation</strong><span>Experimental VAD-region and fixed-window detection modes.</span></div></li>
+            </ul>
+            <button class="btn btn-primary" id="previewTryBtn">Try with your audio <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="languagesSection">
+      <div class="container">
+        <div class="section-head center reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Supported Languages</div>
+          <h2 class="section-title">Six languages. <span class="text-blue">One model family.</span></h2>
+          <p class="section-sub">Built for Indian multilingual speech, with English support.</p>
+        </div>
+        <div class="lang-grid">
+          <div class="lang-card reveal" style="--lc:#7C3AED"><div class="lang-native">ಕನ್ನಡ</div><div class="lang-name">Kannada</div><div class="lang-tag">Dravidian</div></div>
+          <div class="lang-card reveal" style="--lc:#EA580C"><div class="lang-native">हिन्दी</div><div class="lang-name">Hindi</div><div class="lang-tag">Indo-Aryan</div></div>
+          <div class="lang-card reveal" style="--lc:#0891B2"><div class="lang-native">தமிழ்</div><div class="lang-name">Tamil</div><div class="lang-tag">Dravidian</div></div>
+          <div class="lang-card reveal" style="--lc:#2563EB"><div class="lang-native">తెలుగు</div><div class="lang-name">Telugu</div><div class="lang-tag">Dravidian</div></div>
+          <div class="lang-card reveal" style="--lc:#DB2777"><div class="lang-native">मराठी</div><div class="lang-name">Marathi</div><div class="lang-tag">Indo-Aryan</div></div>
+          <div class="lang-card reveal" style="--lc:#059669"><div class="lang-native">English</div><div class="lang-name">English</div><div class="lang-tag">Global</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilitiesSection">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Core Capabilities</div>
+          <h2 class="section-title">Built for real speech. <span class="text-blue">Designed for trust.</span></h2>
+          <p class="section-sub">Every capability is powered by the existing scratch-trained model and real inference pipeline.</p>
+        </div>
+        <div class="cap-grid">
+          <div class="cap-card reveal"><div class="cap-icon blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></div><h3>Scratch-Trained ECAPA-TDNN</h3><p>Primary 6-language model trained from random initialization. No pretrained speech models, no transfer learning.</p></div>
+          <div class="cap-card reveal"><div class="cap-icon cyan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg></div><h3>80-Bin Log-Mel Features</h3><p>16 kHz mono audio, 25ms frames, 10ms hop, per-utterance CMVN ? the same pipeline used in evaluation.</p></div>
+          <div class="cap-card reveal"><div class="cap-icon green"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Confidence-Aware Decisions</h3><p>Low-confidence and ambiguous predictions are surfaced honestly instead of forced into a wrong label.</p></div>
+          <div class="cap-card reveal"><div class="cap-icon purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div><h3>Audio Intelligence Lab</h3><p>Inspect waveforms, spectrograms, VAD mask, SNR and preprocessing effects on real uploaded audio.</p></div>
+          <div class="cap-card reveal"><div class="cap-icon orange"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3>Experimental Multilingual Detection</h3><p>Fixed-window and VAD speech-region modes with timeline, segments, and explicit uncertainty labels.</p></div>
+          <div class="cap-card reveal"><div class="cap-icon teal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></div><h3>Genuine Evaluation</h3><p>Metrics, confusion matrix, noise/short-duration tests, and history come from real saved results and real runs.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="archSection">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Technology</div>
+          <h2 class="section-title">From waveform to <span class="text-blue">language identity.</span></h2>
+          <p class="section-sub">A transparent, end-to-end scratch-trained pipeline.</p>
+        </div>
+        <div class="arch-flow reveal">
+          <div class="arch-node"><div class="arch-node-icon">🎤</div><div class="arch-node-label">Audio Input</div></div>
+          <div class="arch-connector"><div class="arch-dot"></div></div>
+          <div class="arch-node"><div class="arch-node-icon">↻</div><div class="arch-node-label">Resampling 16kHz</div></div>
+          <div class="arch-connector"><div class="arch-dot"></div></div>
+          <div class="arch-node"><div class="arch-node-icon">▦</div><div class="arch-node-label">Log-Mel Spectrogram</div></div>
+          <div class="arch-connector"><div class="arch-dot"></div></div>
+          <div class="arch-node highlight"><div class="arch-node-icon">◈</div><div class="arch-node-label">ECAPA-TDNN</div></div>
+          <div class="arch-connector"><div class="arch-dot"></div></div>
+          <div class="arch-node"><div class="arch-node-icon">◎</div><div class="arch-node-label">Attentive Pooling</div></div>
+          <div class="arch-connector"><div class="arch-dot"></div></div>
+          <div class="arch-node"><div class="arch-node-icon">✓</div><div class="arch-node-label">Confidence-Aware Output</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="metricsSection">
+      <div class="container">
+        <div class="section-head center reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Genuine Performance</div>
+          <h2 class="section-title">Measured results. <span class="text-blue">No fabricated metrics.</span></h2>
+          <p class="section-sub">Values loaded from saved evaluation artifacts (held-out FLEURS test).</p>
+        </div>
+        <div class="metrics-grid reveal">
+          <div class="metric-card"><div class="metric-value" data-count="87.77" data-suffix="%">0%</div><div class="metric-label">Test Accuracy</div></div>
+          <div class="metric-card"><div class="metric-value" data-count="87.90" data-suffix="%">0%</div><div class="metric-label">Macro F1-Score</div></div>
+          <div class="metric-card"><div class="metric-value" data-count="6">0</div><div class="metric-label">Supported Languages</div></div>
+          <div class="metric-card"><div class="metric-value" data-count="3981">0</div><div class="metric-label">Held-Out Test Recordings</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="useCasesSection">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Real-World Use Cases</div>
+          <h2 class="section-title">Built for <span class="text-blue">multilingual India.</span></h2>
+        </div>
+        <div class="usecase-grid">
+          <div class="usecase-card reveal"><div class="usecase-icon">✈</div><h3>Travel Assistance</h3><p>Identify a speaker's language quickly to route support in airports, stations, and help desks.</p></div>
+          <div class="usecase-card reveal"><div class="usecase-icon">☎</div><h3>Multilingual Customer Support</h3><p>Detect language before routing calls or messages to the right agent or workflow.</p></div>
+          <div class="usecase-card reveal"><div class="usecase-icon">📢</div><h3>Public Announcements</h3><p>Support language-aware systems for public services and information delivery.</p></div>
+          <div class="usecase-card reveal"><div class="usecase-icon">🎓</div><h3>Educational Accessibility</h3><p>Help language-learning and accessibility tools understand spoken language context.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="container reveal">
+        <div class="cta-card">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Ready to explore</div>
+            <h2 class="section-title">Discover the language behind every voice.</h2>
+            <p class="section-sub">Run real inference on your audio with a scratch-trained model.</p>
+          </div>
+          <button class="btn btn-primary btn-lg" id="finalCtaBtn">Open Dashboard <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="brand"><div class="brand-icon small"><svg viewBox="0 0 48 48" fill="none" width="32" height="32"><circle cx="24" cy="24" r="20" fill="url(#logoG)" opacity="0.12"/><circle cx="24" cy="24" r="20" stroke="url(#logoG)" stroke-width="2"/><rect x="14" y="18" width="3" height="12" rx="1.5" fill="#2563EB"/><rect x="22" y="14" width="3" height="20" rx="1.5" fill="#0EA5E9"/><rect x="30" y="18" width="3" height="12" rx="1.5" fill="#2563EB"/></svg></div><div class="brand-name">Voice<span class="brand-accent">ID</span></div></div>
+        <div class="footer-text">Research prototype • Scratch-trained ECAPA-TDNN • No pretrained speech models</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- DASHBOARD APP -->
+  <div id="appPage" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="brand sidebar-brand" id="sideBrandHome" role="button" tabindex="0">
+          <div class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" width="38" height="38">
+              <circle cx="24" cy="24" r="20" fill="url(#logoG)" opacity="0.12"/>
+              <circle cx="24" cy="24" r="20" stroke="url(#logoG)" stroke-width="2"/>
+              <rect x="14" y="18" width="3" height="12" rx="1.5" fill="#2563EB"/>
+              <rect x="22" y="14" width="3" height="20" rx="1.5" fill="#0EA5E9"/>
+              <rect x="30" y="18" width="3" height="12" rx="1.5" fill="#2563EB"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <div class="brand-name">Voice<span class="brand-accent">ID</span></div>
+            <div class="brand-sub">WORKSPACE</div>
+          </div>
+        </div>
+        <button class="sidebar-collapse" id="sidebarCollapse" aria-label="Collapse sidebar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg></button>
+      </div>
+      <nav class="side-nav" id="sideNav">
+        <button class="side-item active" data-page="overview"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span class="side-label">Overview</span></button>
+        <button class="side-item" data-page="studio"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></span><span class="side-label">Detection Studio</span></button>
+        <button class="side-item" data-page="multilingual"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="side-label">Multilingual Detection</span><span class="side-badge">Exp</span></button>
+        <button class="side-item" data-page="intel"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><span class="side-label">Audio Intelligence Lab</span></button>
+        <button class="side-item" data-page="experiments"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span><span class="side-label">Experiments &amp; Results</span></button>
+        <button class="side-item" data-page="architecture"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"/><path d="m6.3 6.3 2.8 2.8"/><path d="M2 12h4"/><path d="m6.3 17.7 2.8-2.8"/><path d="M12 22v-4"/><path d="m17.7 17.7-2.8-2.8"/><path d="M22 12h-4"/><path d="m17.7 6.3-2.8 2.8"/><circle cx="12" cy="12" r="3"/></svg></span><span class="side-label">Architecture &amp; Training</span></button>
+        <button class="side-item" data-page="history"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><span class="side-label">Prediction History</span></button>
+        <button class="side-item" data-page="about"><span class="side-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span><span class="side-label">About VoiceID</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="model-status" id="modelStatus">
+          <div class="model-status-dot"></div>
+          <div>
+            <div class="model-status-title">Model Ready</div>
+            <div class="model-status-sub" id="modelStatusSub">v6 ECAPA-TDNN • 6 languages</div>
+          </div>
+        </div>
+        <button class="motion-toggle side-motion" id="motionToggleSide" aria-pressed="true"><span class="motion-dot"></span><span class="motion-label">Motion On</span></button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-sidebar-btn" id="mobileSidebarBtn" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+        <div class="topbar-title" id="topbarTitle">Overview</div>
+        <div class="topbar-right">
+          <span class="pill pill-green" id="topbarStatus"><span class="pill-dot"></span>Model Ready</span>
+          <button class="btn btn-ghost btn-sm" id="backToLandingBtn">Landing Page</button>
+        </div>
+      </header>
+
+      <div class="content">
+
+        <!-- OVERVIEW -->
+        <section class="page" id="page-overview">
+          <div class="page-head reveal">
+            <div><div class="eyebrow"><span class="eyebrow-dot"></span> Workspace</div><h1 class="page-title">Overview</h1><p class="page-sub">A snapshot of VoiceID's real model, performance, and recent activity.</p></div>
+          </div>
+          <div class="stat-cards">
+            <div class="stat-card reveal"><div class="stat-icon blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><div class="stat-body"><div class="stat-label">Supported Languages</div><div class="stat-value" id="ovLangs">6</div></div></div>
+            <div class="stat-card reveal"><div class="stat-icon cyan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></div><div class="stat-body"><div class="stat-label">Single-Language Test Accuracy</div><div class="stat-value" id="ovAcc">87.77%</div></div></div>
+            <div class="stat-card reveal"><div class="stat-icon purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div><div class="stat-body"><div class="stat-label">Macro F1-Score</div><div class="stat-value" id="ovF1">87.90%</div></div></div>
+            <div class="stat-card reveal"><div class="stat-icon green"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="stat-body"><div class="stat-label">Held-Out Test Recordings</div><div class="stat-value" id="ovN">3,981</div></div></div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card reveal">
+              <div class="card-head"><div><div class="card-title">Recent Predictions</div><div class="card-sub">From your actual analyses (stored locally)</div></div><button class="btn btn-ghost btn-sm" id="ovViewHistory">View all</button></div>
+              <div id="ovRecent" class="recent-list"><div class="empty-state small"><div class="empty-icon">🎙️</div><div>No analyses yet. Run a prediction to see history here.</div></div></div>
+            </div>
+            <div class="card reveal">
+              <div class="card-head"><div><div class="card-title">Model &amp; Pipeline Status</div><div class="card-sub">Real backend configuration</div></div><span class="pill pill-green"><span class="pill-dot"></span>Ready</span></div>
+              <div class="status-list" id="ovStatus">
+                <div class="status-row"><span class="status-k">Primary model</span><span class="status-v" id="ovModelName">ECAPA-TDNN v6 (scratch)</span></div>
+                <div class="status-row"><span class="status-k">Checkpoint</span><span class="status-v mono" id="ovCkpt">—</span></div>
+                <div class="status-row"><span class="status-k">Languages</span><span class="status-v" id="ovLangList">Kannada, Hindi, Tamil, Telugu, Marathi, English</span></div>
+                <div class="status-row"><span class="status-k">Feature pipeline</span><span class="status-v">16kHz → 80-bin log-mel → CMVN</span></div>
+                <div class="status-row"><span class="status-k">Multilingual</span><span class="status-v">Experimental (fixed-window / VAD)</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card action-card reveal" id="goStudioCard">
+              <div class="action-card-icon blue"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></div>
+              <div><div class="card-title">Single-Language Detection</div><div class="card-sub">Upload or record audio and get a confidence-aware prediction.</div></div>
+              <div class="action-arrow">→</div>
+            </div>
+            <div class="card action-card reveal" id="goMultiCard">
+              <div class="action-card-icon purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+              <div><div class="card-title">Multilingual Detection <span class="pill pill-amber" style="margin-left:6px">Experimental</span></div><div class="card-sub">Segment speech by language with timeline and VAD mode.</div></div>
+              <div class="action-arrow">→</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- DETECTION STUDIO -->
+        <section class="page hidden" id="page-studio">
+          <div class="page-head reveal"><div><div class="eyebrow"><span class="eyebrow-dot"></span> Single Language</div><h1 class="page-title">Detection Studio</h1><p class="page-sub">Upload or record audio. The scratch-trained v6 model predicts the spoken language with confidence-aware output.</p></div></div>
+          <div class="studio-grid">
+            <div class="card reveal">
+              <div class="card-head"><div><div class="card-title">Audio Input</div><div class="card-sub">WAV, MP3, M4A, MP4, MPEG, AAC, OGG, FLAC, WEBM</div></div></div>
+              <div class="upload-zone" id="studioDrop">
+                <input type="file" id="studioFile" accept=".wav,.mp3,.m4a,.mp4,.mpeg,.aac,.ogg,.flac,.webm,audio/*" hidden>
+                <div class="upload-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg></div>
+                <div class="upload-title">Drop audio here or <span class="link">browse files</span></div>
+                <div class="upload-sub">Single-language clip recommended for best accuracy</div>
+              </div>
+              <div class="studio-file-row" id="studioFileRow">
+                <button class="btn btn-secondary btn-sm" id="studioBrowseBtn">Browse Files</button>
+                <button class="btn btn-secondary btn-sm" id="studioMicBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg> Record Microphone</button>
+                <span class="file-name" id="studioFileName">No file selected</span>
+              </div>
+              <div id="studioRecStatus" class="rec-status hidden">Recording... <span id="studioRecTime">0:00</span> <button class="btn btn-ghost btn-sm" id="studioRecStop">Stop</button></div>
+              <div class="audio-meta" id="studioMeta">
+                <span id="metaDur">Duration: —</span><span id="metaSr">Sample rate: —</span><span id="metaSize">Size: —</span>
+              </div>
+              <div class="waveform-wrap">
+                <canvas id="studioWave" class="wave-canvas" height="160"></canvas>
+                <div class="wave-empty" id="studioWaveEmpty">Waveform will appear after audio is loaded</div>
+              </div>
+              <div class="player-row">
+                <button class="btn btn-ghost btn-sm" id="studioPlayBtn">▶ Play</button>
+                <input type="range" id="studioSeek" class="seek" min="0" max="100" value="0">
+                <span class="time-label" id="studioTime">0:00 / 0:00</span>
+              </div>
+              <audio id="studioAudio" preload="metadata"></audio>
+              <div class="studio-controls">
+                <label class="toggle-row"><input type="checkbox" id="studioAdaptive"><span>Adaptive preprocessing (experimental)</span></label>
+                <div class="control-row">
+                  <label>Confidence threshold <span id="studioThrVal">0.55</span></label>
+                  <input type="range" id="studioThr" min="0.2" max="0.9" step="0.01" value="0.55">
+                </div>
+                <div class="control-row">
+                  <label>Top-2 margin <span id="studioMarginVal">0.10</span></label>
+                  <input type="range" id="studioMargin" min="0" max="0.4" step="0.01" value="0.10">
+                </div>
+              </div>
+              <button class="btn btn-primary btn-full" id="studioAnalyzeBtn"><span class="btn-label">Analyze Audio</span></button>
+              <div id="studioError" class="error-box hidden"></div>
+            </div>
+
+            <div class="card reveal" id="studioResultCard">
+              <div class="card-head"><div><div class="card-title">Prediction Result</div><div class="card-sub">Real v6 ECAPA-TDNN inference</div></div><span class="pill" id="studioStatusPill">Waiting</span></div>
+              <div id="studioResultEmpty" class="empty-state"><div class="empty-icon">🎧</div><div>Run analysis to see the predicted language, confidence, and probabilities.</div></div>
+              <div id="studioResult" class="hidden">
+                <div class="pred-hero">
+                  <div class="pred-lang">
+                    <div class="pred-label">Detected Language</div>
+                    <div class="pred-name" id="predName">—</div>
+                    <div class="pred-native" id="predNative">—</div>
+                    <div class="pred-meta" id="predMeta">—</div>
+                  </div>
+                  <div class="conf-ring-wrap">
+                    <svg class="conf-ring" viewBox="0 0 120 120">
+                      <circle cx="60" cy="60" r="52" fill="none" stroke="#E6EEF7" stroke-width="10"/>
+                      <circle cx="60" cy="60" r="52" fill="none" stroke="url(#logoG)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" id="confRing" transform="rotate(-90 60 60)"/>
+                    </svg>
+                    <div class="conf-ring-text"><div class="conf-ring-val" id="confRingVal">0%</div><div class="conf-ring-label">Confidence</div></div>
+                  </div>
+                </div>
+                <div class="probs" id="probBars"></div>
+                <div class="diag-grid">
+                  <div class="diag-item"><div class="diag-k">Inference time</div><div class="diag-v" id="diagInfer">—</div></div>
+                  <div class="diag-item"><div class="diag-k">Audio quality</div><div class="diag-v" id="diagQuality">—</div></div>
+                  <div class="diag-item"><div class="diag-k">RMS / SNR</div><div class="diag-v" id="diagSnr">—</div></div>
+                  <div class="diag-item"><div class="diag-k">Preprocessing</div><div class="diag-v" id="diagPrep">—</div></div>
+                </div>
+                <div id="predNote" class="note-box hidden"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MULTILINGUAL -->
+        <section class="page hidden" id="page-multilingual">
+          <div class="page-head reveal"><div><div class="eyebrow"><span class="eyebrow-dot"></span> Experimental</div><h1 class="page-title">Multilingual Detection</h1><p class="page-sub">Segment-level language detection with timestamps. Uses existing v6 scratch model. Ambiguous segments are labeled explicitly.</p></div></div>
+          <div class="card reveal">
+            <div class="studio-file-row wrap">
+              <div class="upload-zone compact" id="multiDrop">
+                <input type="file" id="multiFile" accept=".wav,.mp3,.m4a,.mp4,.mpeg,.aac,.ogg,.flac,.webm,audio/*" hidden>
+                <div><strong>Drop audio</strong> or <span class="link" id="multiBrowse">browse</span></div>
+                <div class="upload-sub" id="multiFileName">No file selected</div>
+              </div>
+              <button class="btn btn-secondary btn-sm" id="multiMicBtn">● Record</button>
+              <div id="multiRecStatus" class="rec-status hidden">Recording... <span id="multiRecTime">0:00</span> <button class="btn btn-ghost btn-sm" id="multiRecStop">Stop</button></div>
+            </div>
+            <div class="controls-grid">
+              <div class="control-row"><label>Detection mode</label><select id="multiMode" class="select"><option value="fixed_window">Fixed windows (default)</option><option value="vad_region">VAD speech-region segmentation (experimental)</option></select></div>
+              <div class="control-row"><label>Window (sec) <span id="multiWinVal">3.0</span></label><input type="range" id="multiWin" min="2" max="4" step="0.5" value="3"></div>
+              <div class="control-row"><label>Hop (sec) <span id="multiHopVal">1.0</span></label><input type="range" id="multiHop" min="0.5" max="2" step="0.5" value="1"></div>
+              <div class="control-row"><label>Confidence <span id="multiThrVal">0.55</span></label><input type="range" id="multiThr" min="0.3" max="0.9" step="0.01" value="0.55"></div>
+              <div class="control-row"><label>Margin <span id="multiMarginVal">0.10</span></label><input type="range" id="multiMargin" min="0.01" max="0.4" step="0.01" value="0.10"></div>
+              <div class="control-row toggle-row"><input type="checkbox" id="multiAdaptive" checked><span>Adaptive preprocessing</span></div>
+            </div>
+            <div class="player-row"><button class="btn btn-ghost btn-sm" id="multiPlayBtn">▶ Play</button><input type="range" id="multiSeek" class="seek" min="0" max="100" value="0"><span class="time-label" id="multiTime">0:00 / 0:00</span></div>
+            <audio id="multiAudio" preload="metadata"></audio>
+            <button class="btn btn-primary" id="multiAnalyzeBtn">Analyze Multilingual Audio</button>
+            <div id="multiError" class="error-box hidden"></div>
+          </div>
+
+          <div id="multiResult" class="hidden">
+            <div class="stat-cards four">
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">Status</div><div class="stat-value small" id="multiStatus">—</div></div></div>
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">Detected languages</div><div class="stat-value small" id="multiLangs">—</div></div></div>
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">Speech (sec)</div><div class="stat-value small" id="multiSpeech">—</div></div></div>
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">Mode / Inference</div><div class="stat-value small" id="multiInfer">—</div></div></div>
+            </div>
+            <div class="grid-2">
+              <div class="card reveal">
+                <div class="card-head"><div><div class="card-title">Language Timeline</div><div class="card-sub">Actual detected regions (colored). Click to seek.</div></div></div>
+                <div class="timeline-wrap">
+                  <canvas id="multiWave" class="wave-canvas" height="140"></canvas>
+                  <div class="timeline-bar" id="multiTimeline"></div>
+                  <div class="timeline-legend" id="multiLegend"></div>
+                </div>
+              </div>
+              <div class="card reveal">
+                <div class="card-head"><div><div class="card-title">Language Duration Distribution</div><div class="card-sub">From detected segments</div></div></div>
+                <div class="donut-wrap">
+                  <svg id="multiDonut" viewBox="0 0 220 220" width="220" height="220"></svg>
+                  <div class="donut-legend" id="multiDonutLegend"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card reveal">
+              <div class="card-head"><div><div class="card-title">Segment Breakdown</div><div class="card-sub">Timestamps from actual inference</div></div></div>
+              <div class="table-wrap"><table class="table" id="multiSegTable"><thead><tr><th>Start</th><th>End</th><th>Duration</th><th>Language</th><th>Confidence</th><th>Play</th></tr></thead><tbody id="multiSegBody"></tbody></table></div>
+            </div>
+            <div class="card reveal">
+              <div class="card-head"><div><div class="card-title">Window / Region Details</div><div class="card-sub">Raw predictions used by the selected mode</div></div></div>
+              <div class="table-wrap"><table class="table"><thead><tr><th>Start</th><th>End</th><th>Prediction</th><th>Confidence</th><th>Ambiguous</th></tr></thead><tbody id="multiWinBody"></tbody></table></div>
+            </div>
+            <div class="card reveal debug-card">
+              <div class="card-head"><div><div class="card-title">Debug (actual inference)</div><div class="card-sub">Confirms mode, checkpoint, and raw output</div></div></div>
+              <pre id="multiDebug" class="debug-pre"></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- AUDIO INTEL -->
+        <section class="page hidden" id="page-intel">
+          <div class="page-head reveal"><div><div class="eyebrow"><span class="eyebrow-dot"></span> Analysis</div><h1 class="page-title">Audio Intelligence Lab</h1><p class="page-sub">Inspect real audio features: waveform, log-mel spectrogram, VAD mask, and preprocessing diagnostics.</p></div></div>
+          <div class="card reveal">
+            <div class="studio-file-row wrap">
+              <div class="upload-zone compact" id="intelDrop"><input type="file" id="intelFile" accept=".wav,.mp3,.m4a,.mp4,.mpeg,.aac,.ogg,.flac,.webm,audio/*" hidden><div><strong>Drop audio</strong> or <span class="link" id="intelBrowse">browse</span></div><div class="upload-sub" id="intelFileName">No file selected</div></div>
+              <button class="btn btn-primary" id="intelAnalyzeBtn">Analyze Audio</button>
+            </div>
+            <div id="intelError" class="error-box hidden"></div>
+          </div>
+          <div id="intelResult" class="hidden">
+            <div class="stat-cards four">
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">Duration</div><div class="stat-value small" id="intelDur">—</div></div></div>
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">Active speech</div><div class="stat-value small" id="intelSpeech">—</div></div></div>
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">SNR (before)</div><div class="stat-value small" id="intelSnrB">—</div></div></div>
+              <div class="stat-card small"><div class="stat-body"><div class="stat-label">SNR (after)</div><div class="stat-value small" id="intelSnrA">—</div></div></div>
+            </div>
+            <div class="grid-2">
+              <div class="card reveal"><div class="card-head"><div><div class="card-title">Original Waveform</div><div class="card-sub">Actual uploaded audio</div></div></div><canvas id="intelWaveOrig" class="wave-canvas" height="160"></canvas></div>
+              <div class="card reveal"><div class="card-head"><div><div class="card-title">Processed Waveform</div><div class="card-sub">After preprocessing (16kHz / trim / normalize as selected)</div></div></div><canvas id="intelWaveProc" class="wave-canvas" height="160"></canvas></div>
+            </div>
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Log-Mel Spectrogram</div><div class="card-sub">80 mel bins • real computed features</div></div></div><canvas id="intelSpec" class="spec-canvas" height="260"></canvas></div>
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">VAD / Energy Mask</div><div class="card-sub">Energy-based speech activity (diagnostic)</div></div></div><canvas id="intelVad" class="wave-canvas" height="120"></canvas></div>
+          </div>
+        </section>
+
+        <!-- EXPERIMENTS -->
+        <section class="page hidden" id="page-experiments">
+          <div class="page-head reveal"><div><div class="eyebrow"><span class="eyebrow-dot"></span> Genuine Results</div><h1 class="page-title">Experiments &amp; Results</h1><p class="page-sub">All metrics loaded from saved evaluation artifacts. No fabricated values.</p></div></div>
+          <div class="stat-cards">
+            <div class="stat-card reveal"><div class="stat-body"><div class="stat-label">Test Accuracy (v6, 6-lang)</div><div class="stat-value" id="exAcc">—</div></div></div>
+            <div class="stat-card reveal"><div class="stat-body"><div class="stat-label">Macro F1</div><div class="stat-value" id="exF1">—</div></div></div>
+            <div class="stat-card reveal"><div class="stat-body"><div class="stat-label">Macro Precision</div><div class="stat-value" id="exP">—</div></div></div>
+            <div class="stat-card reveal"><div class="stat-body"><div class="stat-label">Macro Recall</div><div class="stat-value" id="exR">—</div></div></div>
+          </div>
+          <div class="grid-2">
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Model Comparison</div><div class="card-sub">Scratch models (genuine saved results)</div></div></div><div id="exCompare" class="bar-chart"></div></div>
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Per-Language Recall (Held-Out Test)</div><div class="card-sub">v6 6-language model</div></div></div><div id="exRecall" class="bar-chart"></div></div>
+          </div>
+          <div class="grid-2">
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Confusion Matrix</div><div class="card-sub">Held-out test (rows=true, cols=pred)</div></div></div><div id="exCm" class="cm-wrap"></div></div>
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Noise Robustness (SNR)</div><div class="card-sub">Synthetic noise evaluation (measured)</div></div></div><div id="exNoise" class="bar-chart"></div></div>
+          </div>
+          <div class="grid-2">
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Short-Duration Performance</div><div class="card-sub">Macro-F1 by clip length</div></div></div><div id="exShort" class="bar-chart"></div></div>
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Multilingual Evaluation (Experimental)</div><div class="card-sub">Held-out synthetic multilingual set</div></div></div><div id="exMulti" class="bar-chart"></div></div>
+          </div>
+          <div class="card reveal"><div class="card-head"><div><div class="card-title">Training / Validation Curves</div><div class="card-sub">From saved training history where available</div></div></div><div id="exCurves" class="curve-wrap"><div class="empty-state small">Training history file not found for this run.</div></div></div>
+        </section>
+
+        <!-- ARCHITECTURE -->
+        <section class="page hidden" id="page-architecture">
+          <div class="page-head reveal"><div><div class="eyebrow"><span class="eyebrow-dot"></span> Model</div><h1 class="page-title">Architecture &amp; Training</h1><p class="page-sub">Transparent scratch-trained pipeline and real project configuration.</p></div></div>
+          <div class="card reveal">
+            <div class="card-head"><div><div class="card-title">End-to-End Pipeline</div><div class="card-sub">Animated data flow (conceptual)</div></div></div>
+            <div class="arch-flow big">
+              <div class="arch-node"><div class="arch-node-icon">🎤</div><div class="arch-node-label">Audio Input</div><div class="arch-node-sub">WAV/MP3/OGG...</div></div>
+              <div class="arch-connector"><div class="arch-dot"></div></div>
+              <div class="arch-node"><div class="arch-node-icon">↻</div><div class="arch-node-label">Resampling</div><div class="arch-node-sub">16 kHz mono</div></div>
+              <div class="arch-connector"><div class="arch-dot"></div></div>
+              <div class="arch-node"><div class="arch-node-icon">▦</div><div class="arch-node-label">Log-Mel Spectrogram</div><div class="arch-node-sub">80 bins • 25ms/10ms</div></div>
+              <div class="arch-connector"><div class="arch-dot"></div></div>
+              <div class="arch-node highlight"><div class="arch-node-icon">◈</div><div class="arch-node-label">ECAPA-TDNN</div><div class="arch-node-sub">Scratch-trained</div></div>
+              <div class="arch-connector"><div class="arch-dot"></div></div>
+              <div class="arch-node"><div class="arch-node-icon">◎</div><div class="arch-node-label">Attentive Pooling</div><div class="arch-node-sub">Utterance embedding</div></div>
+              <div class="arch-connector"><div class="arch-dot"></div></div>
+              <div class="arch-node"><div class="arch-node-icon">✓</div><div class="arch-node-label">Confidence-Aware Output</div><div class="arch-node-sub">Reject ambiguous</div></div>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Model &amp; Training</div><div class="card-sub">From project config</div></div></div>
+              <div class="status-list">
+                <div class="status-row"><span class="status-k">Primary model</span><span class="status-v">ECAPA-TDNN v6 (6-language)</span></div>
+                <div class="status-row"><span class="status-k">Training</span><span class="status-v">From scratch (random init), no pretrained weights</span></div>
+                <div class="status-row"><span class="status-k">Languages</span><span class="status-v">Kannada, Hindi, Tamil, Telugu, Marathi, English</span></div>
+                <div class="status-row"><span class="status-k">Features</span><span class="status-v">80-mel log spectrogram, 16kHz, 25ms/10ms, CMVN</span></div>
+                <div class="status-row"><span class="status-k">Loss / Opt</span><span class="status-v">Cross-entropy, AdamW (per training config)</span></div>
+                <div class="status-row"><span class="status-k">Selection</span><span class="status-v">Best validation macro-F1 checkpoint</span></div>
+              </div>
+            </div>
+            <div class="card reveal"><div class="card-head"><div><div class="card-title">Dataset Composition</div><div class="card-sub">Genuine sources</div></div></div>
+              <div class="status-list">
+                <div class="status-row"><span class="status-k">FLEURS</span><span class="status-v">Kannada, Hindi, Tamil, Telugu, Marathi, English (en_us)</span></div>
+                <div class="status-row"><span class="status-k">Kathbath</span><span class="status-v">Additional Indic train audio (Kn/Hi/Ta/Te/Mr)</span></div>
+                <div class="status-row"><span class="status-k">Train / Val / Test</span><span class="status-v">Train+extra_train / validation / held-out test</span></div>
+                <div class="status-row"><span class="status-k">Held-out test</span><span class="status-v">3,981 recordings (FLEURS test)</span></div>
+                <div class="status-row"><span class="status-k">Leakage checks</span><span class="status-v">No duplicate rec_ids, no cross-split rec_id leakage found</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="card reveal"><div class="card-head"><div><div class="card-title">Novelty / Practical Features</div></div></div>
+            <div class="cap-grid compact">
+              <div class="cap-card small"><h3>Scratch Training</h3><p>No pretrained speech encoder or transfer learning.</p></div>
+              <div class="cap-card small"><h3>Confidence-Aware Rejection</h3><p>Ambiguous/low-confidence cases labeled honestly.</p></div>
+              <div class="cap-card small"><h3>Adaptive Preprocessing</h3><p>Optional trim/normalization for noisy real-world audio.</p></div>
+              <div class="cap-card small"><h3>Multilingual Segmentation (Exp.)</h3><p>Fixed-window and VAD-region modes with timestamps.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HISTORY -->
+        <section class="page hidden" id="page-history">
+          <div class="page-head reveal"><div><div class="eyebrow"><span class="eyebrow-dot"></span> Records</div><h1 class="page-title">Prediction History</h1><p class="page-sub">Actual predictions made in this workspace (stored locally).</p></div>
+            <div class="page-actions">
+              <button class="btn btn-secondary btn-sm" id="historyExportCsv">Export CSV</button>
+              <button class="btn btn-secondary btn-sm" id="historyExportJson">Export JSON</button>
+              <button class="btn btn-ghost btn-sm danger" id="historyClear">Clear History</button>
+            </div>
+          </div>
+          <div class="card reveal">
+            <div class="history-filters">
+              <input id="historySearch" class="input" placeholder="Search by filename..." />
+              <select id="historyLang" class="select"><option value="">All languages</option></select>
+              <select id="historyType" class="select"><option value="">All types</option><option value="single">Single-language</option><option value="multilingual">Multilingual</option></select>
+            </div>
+            <div class="table-wrap"><table class="table"><thead><tr><th>Time</th><th>File</th><th>Type</th><th>Detected</th><th>Confidence</th><th>Duration</th><th></th></tr></thead><tbody id="historyBody"></tbody></table></div>
+            <div id="historyEmpty" class="empty-state small"><div class="empty-icon">🕘</div><div>No history yet.</div></div>
+          </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="page hidden" id="page-about">
+          <div class="page-head reveal"><div><div class="eyebrow"><span class="eyebrow-dot"></span> About</div><h1 class="page-title">About VoiceID</h1><p class="page-sub">What it does, how it's built, and where its limits are.</p></div></div>
+          <div class="grid-2">
+            <div class="card reveal"><div class="card-head"><div class="card-title">Project Introduction</div></div><p class="prose">VoiceID is a research prototype for spoken language identification across five Indian languages (Kannada, Hindi, Tamil, Telugu, Marathi) and English. It uses a scratch-trained ECAPA-TDNN model and confidence-aware inference.</p><p class="prose"><strong>Not a translator.</strong> It identifies the language being spoken; it does not translate or transcribe speech.</p></div>
+            <div class="card reveal"><div class="card-head"><div class="card-title">Objectives</div></div><ul class="check-list compact"><li><span class="check-icon">✓</span><div><span>Accurate single-language identification for 6 supported languages.</span></div></li><li><span class="check-icon">?</span><div><span>Confidence-aware rejection for ambiguous/unsupported audio.</span></div></li><li><span class="check-icon">?</span><div><span>Experimental multilingual segmentation with timestamps.</span></div></li><li><span class="check-icon">?</span><div><span>Transparent, genuine evaluation and no fabricated metrics.</span></div></li></ul></div>
+          </div>
+          <div class="card reveal"><div class="card-head"><div class="card-title">Limitations (honest)</div></div>
+            <ul class="limit-list">
+              <li>Multilingual detection is <strong>experimental</strong>. Fixed-window mode struggles on mixed/boundary windows; VAD-region mode works well for pause-separated clips but is not reliable for continuous code-switching.</li>
+              <li>Short clips (1–3s) and heavy noise reduce accuracy (measured).</li>
+              <li>Model trained on FLEURS/Kathbath read speech; real-world accents/noise/domain shift may reduce performance.</li>
+              <li>English training data is FLEURS en_us (US English) — Indian-accented English coverage is limited.</li>
+              <li>No genuine 6-language code-switched LID dataset was integrated; synthetic mixes were used for experiments.</li>
+            </ul>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

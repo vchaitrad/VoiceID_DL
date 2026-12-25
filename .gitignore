@@ -1,0 +1,50 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local/runtime
+*.log
+logs/
+tmp_inspect/
+tmp_*.txt
+tmp_*.json
+tmp_*.py
+
+# Large data / caches / checkpoints (use Git LFS if you need to version these)
+data/cache/
+data/raw/
+data/processed/
+data/external_test/
+data/external/
+data/features/
+data/real_world/
+data/eval_multilingual_synth/
+experiments/**/checkpoints/
+experiments/optuna/
+*.pt
+*.pth
+*.npy
+*.npz
+*.pkl
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.flac
+*.ogg
+*.webm
+
+# Streamlit
+.streamlit/

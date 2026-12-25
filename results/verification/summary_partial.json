@@ -1,0 +1,245 @@
+{
+  "single": {
+    "accuracy": 0.8776689274051745,
+    "macro_precision": 0.8887249877849923,
+    "macro_recall": 0.871218702039895,
+    "macro_f1": 0.8789856284170322,
+    "confusion_matrix": [
+      [
+        743,
+        2,
+        13,
+        23,
+        57,
+        0
+      ],
+      [
+        8,
+        325,
+        4,
+        5,
+        73,
+        3
+      ],
+      [
+        31,
+        3,
+        537,
+        11,
+        5,
+        4
+      ],
+      [
+        24,
+        3,
+        10,
+        395,
+        30,
+        10
+      ],
+      [
+        77,
+        31,
+        19,
+        9,
+        877,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        28,
+        617
+      ]
+    ],
+    "labels": [
+      "Kannada",
+      "Hindi",
+      "Tamil",
+      "Telugu",
+      "Marathi",
+      "English"
+    ],
+    "per_language": {
+      "Kannada": {
+        "n": 838,
+        "recall": 0.8866348448687351,
+        "precision": 0.8414496036240091
+      },
+      "Hindi": {
+        "n": 418,
+        "recall": 0.777511961722488,
+        "precision": 0.8904109589041096
+      },
+      "Tamil": {
+        "n": 591,
+        "recall": 0.9086294416243654,
+        "precision": 0.9210977701543739
+      },
+      "Telugu": {
+        "n": 472,
+        "recall": 0.836864406779661,
+        "precision": 0.8896396396396397
+      },
+      "Marathi": {
+        "n": 1015,
+        "recall": 0.864039408866995,
+        "precision": 0.819626168224299
+      },
+      "English": {
+        "n": 647,
+        "recall": 0.9536321483771252,
+        "precision": 0.970125786163522
+      }
+    },
+    "n_total": 3981,
+    "n_english_test": 647
+  },
+  "noise": {
+    "clean_accuracy": 0.8666666666666667,
+    "n_per_lang": 30,
+    "by_noise_snr": [
+      {
+        "noise": "babble",
+        "snr_db": 0,
+        "accuracy": 0.3277777777777778,
+        "n": 180
+      },
+      {
+        "noise": "babble",
+        "snr_db": 5,
+        "accuracy": 0.4666666666666667,
+        "n": 180
+      },
+      {
+        "noise": "babble",
+        "snr_db": 10,
+        "accuracy": 0.6166666666666667,
+        "n": 180
+      },
+      {
+        "noise": "babble",
+        "snr_db": 20,
+        "accuracy": 0.8,
+        "n": 180
+      },
+      {
+        "noise": "fan",
+        "snr_db": 0,
+        "accuracy": 0.8333333333333334,
+        "n": 180
+      },
+      {
+        "noise": "fan",
+        "snr_db": 5,
+        "accuracy": 0.8222222222222222,
+        "n": 180
+      },
+      {
+        "noise": "fan",
+        "snr_db": 10,
+        "accuracy": 0.8333333333333334,
+        "n": 180
+      },
+      {
+        "noise": "fan",
+        "snr_db": 20,
+        "accuracy": 0.8333333333333334,
+        "n": 180
+      },
+      {
+        "noise": "pink",
+        "snr_db": 0,
+        "accuracy": 0.4444444444444444,
+        "n": 180
+      },
+      {
+        "noise": "pink",
+        "snr_db": 5,
+        "accuracy": 0.5722222222222222,
+        "n": 180
+      },
+      {
+        "noise": "pink",
+        "snr_db": 10,
+        "accuracy": 0.7388888888888889,
+        "n": 180
+      },
+      {
+        "noise": "pink",
+        "snr_db": 20,
+        "accuracy": 0.8388888888888889,
+        "n": 180
+      },
+      {
+        "noise": "traffic",
+        "snr_db": 0,
+        "accuracy": 0.8333333333333334,
+        "n": 180
+      },
+      {
+        "noise": "traffic",
+        "snr_db": 5,
+        "accuracy": 0.85,
+        "n": 180
+      },
+      {
+        "noise": "traffic",
+        "snr_db": 10,
+        "accuracy": 0.8555555555555555,
+        "n": 180
+      },
+      {
+        "noise": "traffic",
+        "snr_db": 20,
+        "accuracy": 0.8444444444444444,
+        "n": 180
+      },
+      {
+        "noise": "white",
+        "snr_db": 0,
+        "accuracy": 0.38333333333333336,
+        "n": 180
+      },
+      {
+        "noise": "white",
+        "snr_db": 5,
+        "accuracy": 0.5555555555555556,
+        "n": 180
+      },
+      {
+        "noise": "white",
+        "snr_db": 10,
+        "accuracy": 0.6388888888888888,
+        "n": 180
+      },
+      {
+        "noise": "white",
+        "snr_db": 20,
+        "accuracy": 0.8444444444444444,
+        "n": 180
+      }
+    ],
+    "by_snr": {
+      "0.0": 0.5644444444444444,
+      "5.0": 0.6533333333333333,
+      "10.0": 0.7366666666666667,
+      "20.0": 0.8322222222222222
+    },
+    "noise_types": [
+      "white",
+      "pink",
+      "babble",
+      "traffic",
+      "fan"
+    ],
+    "snrs": [
+      20,
+      10,
+      5,
+      0
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "file": "hi_in_demo.wav",
+    "source": "project_demo",
+    "duration_sec": 9.12,
+    "prediction": "Hindi",
+    "confidence": 0.6898,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.6897717714309692
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.1561095267534256
+      }
+    ]
+  },
+  {
+    "file": "kn_in_demo.wav",
+    "source": "project_demo",
+    "duration_sec": 10.0,
+    "prediction": "Kannada",
+    "confidence": 0.553,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Kannada",
+        "prob": 0.5530121326446533
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.17145100235939026
+      }
+    ]
+  },
+  {
+    "file": "mr_in_demo.wav",
+    "source": "project_demo",
+    "duration_sec": 8.16,
+    "prediction": "Hindi",
+    "confidence": 0.5466,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.5466344952583313
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.2871610224246979
+      }
+    ]
+  },
+  {
+    "file": "ta_in_demo.wav",
+    "source": "project_demo",
+    "duration_sec": 7.8,
+    "prediction": "Tamil",
+    "confidence": 0.5891,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Tamil",
+        "prob": 0.5891153812408447
+      },
+      {
+        "label": "Hindi",
+        "prob": 0.22355015575885773
+      }
+    ]
+  },
+  {
+    "file": "te_in_demo.wav",
+    "source": "project_demo",
+    "duration_sec": 8.28,
+    "prediction": "Telugu",
+    "confidence": 0.4314,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.43135231733322144
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.268043577671051
+      }
+    ]
+  },
+  {
+    "file": "test.wav",
+    "source": "project_demo",
+    "duration_sec": 26.16,
+    "prediction": "Kannada",
+    "confidence": 0.7559,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Kannada",
+        "prob": 0.7559189796447754
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.205282524228096
+      }
+    ]
+  },
+  {
+    "file": "AUD-20261221-WA0006.wav",
+    "source": "downloads",
+    "duration_sec": 15.81,
+    "prediction": "Telugu",
+    "confidence": 0.4009,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.4009176194667816
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.29283446073532104
+      }
+    ]
+  },
+  {
+    "file": "AUDIO.wav",
+    "source": "downloads",
+    "duration_sec": 6.56,
+    "prediction": "Hindi",
+    "confidence": 0.4721,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.47205477952957153
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.22146929800510406
+      }
+    ]
+  },
+  {
+    "file": "Audio_H.wav",
+    "source": "downloads",
+    "duration_sec": 5.59,
+    "prediction": "Hindi",
+    "confidence": 0.6658,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.6657557487487793
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.1894151121377945
+      }
+    ]
+  },
+  {
+    "file": "Audio_k.wav",
+    "source": "downloads",
+    "duration_sec": 7.13,
+    "prediction": "Tamil",
+    "confidence": 0.561,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Tamil",
+        "prob": 0.5610366463661194
+      },
+      {
+        "label": "Hindi",
+        "prob": 0.2533011734485626
+      }
+    ]
+  },
+  {
+    "file": "M.ogg",
+    "source": "downloads",
+    "duration_sec": 3.37,
+    "prediction": "Marathi",
+    "confidence": 0.7395,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Marathi",
+        "prob": 0.7394851446151733
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.20420357584953308
+      }
+    ]
+  },
+  {
+    "file": "Te.ogg",
+    "source": "downloads",
+    "duration_sec": 3.57,
+    "prediction": "Telugu",
+    "confidence": 0.7716,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.7716339230537415
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.09012366831302643
+      }
+    ]
+  },
+  {
+    "file": "multi S.ogg",
+    "source": "downloads",
+    "duration_sec": 8.73,
+    "prediction": "Tamil",
+    "confidence": 0.3721,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Tamil",
+        "prob": 0.37212997674942017
+      },
+      {
+        "label": "Hindi",
+        "prob": 0.23100616037845612
+      }
+    ]
+  },
+  {
+    "file": "multilingual S.ogg",
+    "source": "downloads",
+    "duration_sec": 4.73,
+    "prediction": "Hindi",
+    "confidence": 0.7522,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.752225399017334
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.13650859892368317
+      }
+    ]
+  },
+  {
+    "file": "multilingual_with_unknown.wav",
+    "source": "downloads",
+    "duration_sec": 44.2,
+    "prediction": "Hindi",
+    "confidence": 0.3348,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.3348159193992615
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.2879643738269806
+      }
+    ]
+  },
+  {
+    "file": "section-0s (1).wav",
+    "source": "downloads",
+    "duration_sec": 1.5,
+    "prediction": "Marathi",
+    "confidence": 0.3824,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Marathi",
+        "prob": 0.3824414908885956
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.32197484374046326
+      }
+    ]
+  },
+  {
+    "file": "section-0s.wav",
+    "source": "downloads",
+    "duration_sec": 1.5,
+    "prediction": "Marathi",
+    "confidence": 0.3824,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Marathi",
+        "prob": 0.3824414908885956
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.32197484374046326
+      }
+    ]
+  }
+]

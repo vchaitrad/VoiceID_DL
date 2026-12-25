@@ -1,0 +1,13 @@
+torch
+torchvision
+numpy
+scipy
+librosa
+soundfile
+matplotlib
+pandas
+scikit-learn
+optuna
+streamlit
+pyarrow
+pyyaml

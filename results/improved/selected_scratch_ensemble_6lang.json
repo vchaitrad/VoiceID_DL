@@ -1,0 +1,103 @@
+{
+  "selected_by": "fleurs_validation_macro_f1_only",
+  "labels": [
+    "Kannada",
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Marathi",
+    "English"
+  ],
+  "langs": [
+    "Kannada",
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Marathi",
+    "English"
+  ],
+  "components": [
+    {
+      "name": "ECAPA-v6-sixlang",
+      "type": "ecapa",
+      "weight": 1.0,
+      "checkpoint": "experiments/ecapa_tdnn_scratch/v6_sixlang/checkpoints/best_checkpoint.pt",
+      "val_macro_f1": 0.8519654119248301
+    }
+  ],
+  "validation_bias": [
+    0.341667,
+    -0.008333,
+    0.141667,
+    -0.258333,
+    0.641667,
+    -0.858333
+  ],
+  "validation_metrics": {
+    "accuracy": 0.8813320825515948,
+    "macro_precision": 0.8885056223963166,
+    "macro_recall": 0.8742714962649821,
+    "macro_f1": 0.8800974469480775,
+    "balanced_accuracy": 0.8742714962649821,
+    "per_language_recall": {
+      "Kannada": 0.8695652173913043,
+      "Hindi": 0.7824267782426778,
+      "Tamil": 0.9045092838196287,
+      "Telugu": 0.8553054662379421,
+      "Marathi": 0.8668171557562077,
+      "English": 0.9670050761421319
+    },
+    "confusion_matrix": [
+      [
+        320,
+        2,
+        6,
+        9,
+        31,
+        0
+      ],
+      [
+        3,
+        187,
+        4,
+        2,
+        41,
+        2
+      ],
+      [
+        19,
+        2,
+        341,
+        8,
+        7,
+        0
+      ],
+      [
+        15,
+        1,
+        10,
+        266,
+        12,
+        7
+      ],
+      [
+        29,
+        14,
+        9,
+        6,
+        384,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        12,
+        381
+      ]
+    ],
+    "n": 2132
+  },
+  "note": "Single 6-language ECAPA-TDNN trained from scratch on FLEURS train/val + Kathbath extra_train (no test). Bias fit on validation only. Official FLEURS test not used for selection/tuning."
+}

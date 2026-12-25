@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "max_epochs": 50,
+  "patience": 7,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "dropout": 0.3,
+  "optimizer": "adamw",
+  "scheduler": "reduce_lr",
+  "weight_decay": 0.0001,
+  "clip_grad": 1.0,
+  "use_amp": true,
+  "n_mels": 128,
+  "n_time": 29,
+  "n_mfcc": 40,
+  "input_dim": 80,
+  "num_classes": 5,
+  "segment_sec": 5.0
+}

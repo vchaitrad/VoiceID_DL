@@ -1,0 +1,46 @@
+:root {
+  --bg: #080B14; --surface: #101625; --card: #151C2E;
+  --violet: #8B5CF6; --cyan: #22D3EE; --text: #F8FAFC; --muted: #94A3B8;
+  --success: #22C55E; --warning: #F59E0B; --error: #EF4444;
+}
+.stApp {
+  background: radial-gradient(900px 460px at 8% -12%, rgba(139,92,246,.18), transparent 62%),
+              radial-gradient(760px 400px at 92% -5%, rgba(34,211,238,.12), transparent 62%), var(--bg);
+  color: var(--text);
+  font-family: Inter, Manrope, system-ui, "Segoe UI", "Nirmala UI", "Noto Sans Kannada",
+               "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans Telugu", sans-serif;
+}
+.block-container { max-width: 1420px; padding-top: 1.25rem; }
+section[data-testid="stSidebar"] { background: var(--surface); border-right: 1px solid rgba(148,163,184,.14); }
+h1,h2,h3,h4 { letter-spacing: -0.025em; color: var(--text); }
+a { color: var(--cyan); }
+[data-testid="stMetric"] {
+  background: linear-gradient(145deg, rgba(21,28,46,.96), rgba(16,22,37,.96));
+  border: 1px solid rgba(139,92,246,.24); border-radius: 14px; padding: 12px 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+[data-testid="stMetricLabel"] { color: var(--muted); font-size: .85rem; }
+[data-testid="stMetricValue"] { color: var(--text); }
+.stButton > button[kind="primary"], .stDownloadButton > button {
+  background: linear-gradient(90deg, var(--violet), #6D28D9); border: 0; border-radius: 10px;
+  color: white; font-weight: 600; transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.stButton > button[kind="primary"]:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(139,92,246,.35); }
+[data-testid="stFileUploader"] { border: 1.5px dashed rgba(34,211,238,.35); border-radius: 14px; padding: 10px; background: rgba(16,22,37,.6); }
+.voiceid-hero {
+  background: linear-gradient(135deg, rgba(21,28,46,.95), rgba(16,22,37,.92));
+  border: 1px solid rgba(139,92,246,.38); border-radius: 20px; padding: 20px 24px;
+  margin: 6px 0 18px; box-shadow: 0 16px 38px rgba(0,0,0,.28);
+}
+.voiceid-hero h1 { margin: 0 0 6px; font-size: 1.9rem; }
+.voiceid-hero p { margin: 0; color: var(--muted); }
+.voiceid-chip { display:inline-block; padding:4px 11px; border-radius:999px; margin:4px 6px 2px 0;
+  background: rgba(139,92,246,.14); border:1px solid rgba(139,92,246,.32); font-size:.88rem; }
+.voiceid-divider { height:1px; background:linear-gradient(90deg,transparent,rgba(34,211,238,.45),transparent); margin:18px 0; }
+.voiceid-caption { color: var(--muted); font-size: .88rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .stApp { animation: vidFade 280ms ease-out; }
+  @keyframes vidFade { from { opacity:.95; transform:translateY(2px); } to { opacity:1; transform:none; } }
+  .voiceid-hero { animation: vidFloat 7s ease-in-out infinite alternate; }
+  @keyframes vidFloat { from { transform:translateY(0); } to { transform:translateY(-3px); } }
+}

@@ -1,0 +1,13 @@
+epoch 1 train_loss 1.4031 val_loss 1.8816 val_acc 0.2179 val_macro_f1 0.1778 val_macro_precision 0.1665 val_macro_recall 0.2477 lr 0.001 time_s 42.1 gpu_mb 878.12060546875
+epoch 2 train_loss 1.2545 val_loss 2.2570 val_acc 0.1391 val_macro_f1 0.1328 val_macro_precision 0.1383 val_macro_recall 0.1567 lr 0.001 time_s 40.7 gpu_mb 878.12060546875
+epoch 3 train_loss 1.1248 val_loss 2.1364 val_acc 0.1946 val_macro_f1 0.1803 val_macro_precision 0.1980 val_macro_recall 0.2101 lr 0.001 time_s 41.8 gpu_mb 878.12060546875
+epoch 4 train_loss 0.9775 val_loss 2.2126 val_acc 0.2293 val_macro_f1 0.2214 val_macro_precision 0.2284 val_macro_recall 0.2491 lr 0.001 time_s 40.9 gpu_mb 878.12060546875
+epoch 5 train_loss 0.7718 val_loss 2.6259 val_acc 0.2191 val_macro_f1 0.2195 val_macro_precision 0.2308 val_macro_recall 0.2463 lr 0.0005 time_s 41.0 gpu_mb 878.12060546875
+epoch 6 train_loss 0.6773 val_loss 2.7215 val_acc 0.2483 val_macro_f1 0.2240 val_macro_precision 0.2676 val_macro_recall 0.2690 lr 0.0005 time_s 39.8 gpu_mb 878.12060546875
+epoch 7 train_loss 0.5952 val_loss 3.0092 val_acc 0.2518 val_macro_f1 0.2366 val_macro_precision 0.2726 val_macro_recall 0.2752 lr 0.0005 time_s 41.8 gpu_mb 878.12060546875
+epoch 8 train_loss 0.4967 val_loss 3.0708 val_acc 0.2678 val_macro_f1 0.2600 val_macro_precision 0.2626 val_macro_recall 0.2894 lr 0.00025 time_s 40.8 gpu_mb 878.12060546875
+epoch 9 train_loss 0.4615 val_loss 3.5354 val_acc 0.2359 val_macro_f1 0.2323 val_macro_precision 0.2523 val_macro_recall 0.2524 lr 0.00025 time_s 41.7 gpu_mb 878.12060546875
+epoch 10 train_loss 0.4248 val_loss 3.4195 val_acc 0.2524 val_macro_f1 0.2418 val_macro_precision 0.2504 val_macro_recall 0.2660 lr 0.00025 time_s 41.7 gpu_mb 878.12060546875
+epoch 11 train_loss 0.3788 val_loss 3.6169 val_acc 0.2369 val_macro_f1 0.2274 val_macro_precision 0.2338 val_macro_recall 0.2645 lr 0.000125 time_s 41.3 gpu_mb 878.12060546875
+epoch 12 train_loss 0.3601 val_loss 3.6190 val_acc 0.2664 val_macro_f1 0.2513 val_macro_precision 0.2484 val_macro_recall 0.2817 lr 0.000125 time_s 41.7 gpu_mb 878.12060546875
+epoch 13 train_loss 0.3400 val_loss 3.6987 val_acc 0.2277 val_macro_f1 0.2211 val_macro_precision 0.2297 val_macro_recall 0.2470 lr 0.000125 time_s 41.5 gpu_mb 878.12060546875

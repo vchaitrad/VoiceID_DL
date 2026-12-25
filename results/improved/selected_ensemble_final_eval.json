@@ -1,0 +1,89 @@
+{
+  "variant": "v4_0.4_v1_0.2_se_combined_0.4",
+  "selection": "FLEURS validation macro-F1 only; fresh_eval reported once for selected ensemble",
+  "components": [
+    {
+      "name": "ecapa_v4",
+      "checkpoint": "experiments/ecapa_tdnn_scratch/v4_kathbath/checkpoints/best_checkpoint.pt",
+      "weight": 0.4,
+      "type": "ecapa"
+    },
+    {
+      "name": "ecapa_v1",
+      "checkpoint": "experiments/ecapa_tdnn_scratch/full/checkpoints/best_checkpoint.pt",
+      "weight": 0.2,
+      "type": "ecapa"
+    },
+    {
+      "name": "se_combined",
+      "checkpoint": "experiments/se_resnet34_scratch/combined_sqrt/checkpoints/best_checkpoint.pt",
+      "weight": 0.4,
+      "type": "se"
+    }
+  ],
+  "fleurs_validation": {
+    "accuracy": 0.810126582278481,
+    "macro_precision": 0.8116846611285711,
+    "macro_recall": 0.8119588751020308,
+    "macro_f1": 0.8086241655861658,
+    "balanced_accuracy": 0.8119588751020308,
+    "per_language_recall": {
+      "Kannada": 0.8804347826086957,
+      "Hindi": 0.7489539748953975,
+      "Tamil": 0.8647214854111406,
+      "Telugu": 0.8681672025723473,
+      "Marathi": 0.6975169300225733
+    }
+  },
+  "kathbath_fresh_eval_unseen_speakers": {
+    "accuracy": 0.8318227593152064,
+    "macro_precision": 0.8475885302532264,
+    "macro_recall": 0.8274808260797439,
+    "macro_f1": 0.8255985100996176,
+    "balanced_accuracy": 0.8274808260797439,
+    "per_language_recall": {
+      "Kannada": 0.6637554585152838,
+      "Hindi": 0.7262638717632552,
+      "Tamil": 0.9886201991465149,
+      "Telugu": 0.8463302752293578,
+      "Marathi": 0.9124343257443083
+    },
+    "confusion_matrix": [
+      [
+        304,
+        0,
+        63,
+        19,
+        72
+      ],
+      [
+        27,
+        589,
+        79,
+        25,
+        91
+      ],
+      [
+        1,
+        0,
+        695,
+        3,
+        4
+      ],
+      [
+        6,
+        0,
+        41,
+        369,
+        20
+      ],
+      [
+        4,
+        5,
+        23,
+        18,
+        521
+      ]
+    ]
+  }
+}

@@ -1,0 +1,731 @@
+{
+  "model": "facebook/mms-lid-126 (local)",
+  "n": 50,
+  "accuracy": 1.0,
+  "per_language_accuracy": {
+    "Kannada": 1.0,
+    "Hindi": 1.0,
+    "Tamil": 1.0,
+    "Telugu": 1.0,
+    "Marathi": 1.0
+  },
+  "confusion_matrix": {
+    "Kannada": {
+      "Kannada": 10
+    },
+    "Hindi": {
+      "Hindi": 10
+    },
+    "Tamil": {
+      "Tamil": 10
+    },
+    "Telugu": {
+      "Telugu": 10
+    },
+    "Marathi": {
+      "Marathi": 10
+    }
+  },
+  "rows": [
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999042749404907,
+        "Hindi": 4.574689228320494e-06,
+        "Tamil": 3.794750227825716e-06,
+        "Telugu": 1.765053457347676e-05,
+        "Marathi": 4.030217041872675e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999042749404907
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999496936798096,
+        "Hindi": 2.444880692564766e-06,
+        "Tamil": 3.407317990422598e-06,
+        "Telugu": 1.091621470550308e-05,
+        "Marathi": 2.125741957570426e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999496936798096
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999009370803833,
+        "Hindi": 6.04754859523382e-06,
+        "Tamil": 4.151693246967625e-06,
+        "Telugu": 2.971075264213141e-05,
+        "Marathi": 1.9267768038844224e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999009370803833
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9991219639778137,
+        "Hindi": 7.94978222984355e-06,
+        "Tamil": 0.000121449695143383,
+        "Telugu": 0.00022696283122058958,
+        "Marathi": 1.3045372725173365e-05
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9991219639778137
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999604225158691,
+        "Hindi": 5.641925326926867e-07,
+        "Tamil": 2.953519697257434e-06,
+        "Telugu": 1.3298719750309829e-05,
+        "Marathi": 1.7760598893801216e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999604225158691
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999594688415527,
+        "Hindi": 1.5774866142237443e-06,
+        "Tamil": 2.3971083464857657e-06,
+        "Telugu": 9.812652933760546e-06,
+        "Marathi": 2.597509137558518e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999594688415527
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999405145645142,
+        "Hindi": 2.1845557967026252e-06,
+        "Tamil": 2.469905894031399e-06,
+        "Telugu": 2.050921830232255e-05,
+        "Marathi": 1.902140979836986e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999405145645142
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999421834945679,
+        "Hindi": 2.322929049114464e-06,
+        "Tamil": 3.326186060803593e-06,
+        "Telugu": 1.688248994469177e-05,
+        "Marathi": 3.0702283311256906e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999421834945679
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999703168869019,
+        "Hindi": 5.405584033724153e-07,
+        "Tamil": 1.4799572909396375e-06,
+        "Telugu": 8.746104867896065e-06,
+        "Marathi": 1.5517706515311147e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999703168869019
+    },
+    {
+      "actual": "Kannada",
+      "pred": "Kannada",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.9999656677246094,
+        "Hindi": 1.0002602266467875e-06,
+        "Tamil": 1.7004859955704887e-06,
+        "Telugu": 8.034852726268582e-06,
+        "Marathi": 1.6600428125457256e-06
+      },
+      "top_overall": "kan",
+      "top_overall_prob": 0.9999656677246094
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 6.194754405441927e-06,
+        "Hindi": 0.9987898468971252,
+        "Tamil": 4.42218862417576e-07,
+        "Telugu": 4.39987024947186e-06,
+        "Marathi": 1.0622356057865545e-05
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.9987898468971252
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.774503107299097e-05,
+        "Hindi": 0.9961872696876526,
+        "Tamil": 1.284950485569425e-06,
+        "Telugu": 3.36761113430839e-05,
+        "Marathi": 6.940450475667603e-06
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.9961872696876526
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.0001027657781378366,
+        "Hindi": 0.9895206689834595,
+        "Tamil": 3.501994342514081e-06,
+        "Telugu": 2.3113538190955296e-05,
+        "Marathi": 2.6581708880257793e-05
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.9895206689834595
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 2.2926301426196005e-06,
+        "Hindi": 0.9997076392173767,
+        "Tamil": 7.058404349891134e-08,
+        "Telugu": 8.651070970699948e-07,
+        "Marathi": 2.4156450308510102e-05
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.9997076392173767
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 2.6191966753685847e-05,
+        "Hindi": 0.9994475245475769,
+        "Tamil": 6.182695528877957e-07,
+        "Telugu": 7.736728548479732e-06,
+        "Marathi": 1.7879503502626903e-05
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.9994475245475769
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.2748817425745074e-05,
+        "Hindi": 0.9971420168876648,
+        "Tamil": 5.547638579628256e-07,
+        "Telugu": 2.731745325945667e-06,
+        "Marathi": 3.292194378445856e-05
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.9971420168876648
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 9.331120054412168e-06,
+        "Hindi": 0.9994342923164368,
+        "Tamil": 1.6615032905065164e-07,
+        "Telugu": 1.2624227565538604e-06,
+        "Marathi": 1.3988659702590667e-05
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.9994342923164368
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.00098555872682482,
+        "Hindi": 0.27074918150901794,
+        "Tamil": 6.102988209022442e-06,
+        "Telugu": 0.00011028326844098046,
+        "Marathi": 0.037376802414655685
+      },
+      "top_overall": "guj",
+      "top_overall_prob": 0.676759660243988
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.8921591617981903e-05,
+        "Hindi": 0.997948944568634,
+        "Tamil": 2.1989383469644963e-07,
+        "Telugu": 3.6004682897328166e-06,
+        "Marathi": 0.000255757913691923
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.997948944568634
+    },
+    {
+      "actual": "Hindi",
+      "pred": "Hindi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.470613460696768e-05,
+        "Hindi": 0.6456664204597473,
+        "Tamil": 7.04467311152257e-07,
+        "Telugu": 3.978883796662558e-06,
+        "Marathi": 8.09136763564311e-05
+      },
+      "top_overall": "hin",
+      "top_overall_prob": 0.6456664204597473
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 4.261955837137066e-06,
+        "Hindi": 2.924009265825589e-07,
+        "Tamil": 0.9999440908432007,
+        "Telugu": 3.1513175144937122e-06,
+        "Marathi": 7.939629540487658e-07
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9999440908432007
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 7.266725333465729e-06,
+        "Hindi": 3.9355163039545005e-07,
+        "Tamil": 0.9999494552612305,
+        "Telugu": 2.488184236426605e-06,
+        "Marathi": 9.910054359352216e-07
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9999494552612305
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 3.556614956323756e-06,
+        "Hindi": 5.180969537832425e-07,
+        "Tamil": 0.9999276399612427,
+        "Telugu": 2.4144940198311815e-06,
+        "Marathi": 1.5961843473633053e-06
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9999276399612427
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 4.901994088868378e-06,
+        "Hindi": 5.358260750654154e-07,
+        "Tamil": 0.9999091625213623,
+        "Telugu": 5.9550252444751095e-06,
+        "Marathi": 7.222412818919111e-07
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9999091625213623
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.5122996956051793e-05,
+        "Hindi": 1.2640649629247491e-06,
+        "Tamil": 0.9998977184295654,
+        "Telugu": 4.153976988163777e-06,
+        "Marathi": 5.478440925799077e-06
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9998977184295654
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 9.913972462527454e-06,
+        "Hindi": 8.624064662399178e-07,
+        "Tamil": 0.9998416900634766,
+        "Telugu": 1.1450243619037792e-05,
+        "Marathi": 1.4280402638178202e-06
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9998416900634766
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.0500947610125877e-05,
+        "Hindi": 4.3822896600431704e-07,
+        "Tamil": 0.9998927116394043,
+        "Telugu": 5.866833816980943e-06,
+        "Marathi": 1.297430571867153e-06
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9998927116394043
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 6.0337497416185215e-06,
+        "Hindi": 4.80306368899619e-07,
+        "Tamil": 0.9999254941940308,
+        "Telugu": 3.772584932448808e-06,
+        "Marathi": 9.240691838385828e-07
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9999254941940308
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 8.242550393333659e-06,
+        "Hindi": 6.558508403031738e-07,
+        "Tamil": 0.9998310804367065,
+        "Telugu": 5.015122951590456e-06,
+        "Marathi": 1.9782876279350603e-06
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9998310804367065
+    },
+    {
+      "actual": "Tamil",
+      "pred": "Tamil",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 5.594163212663261e-06,
+        "Hindi": 5.030254897064879e-07,
+        "Tamil": 0.9999231100082397,
+        "Telugu": 3.366938017279608e-06,
+        "Marathi": 8.465744372188055e-07
+      },
+      "top_overall": "tam",
+      "top_overall_prob": 0.9999231100082397
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 3.4783374758262653e-06,
+        "Hindi": 8.277927463495871e-07,
+        "Tamil": 1.8861373973777518e-06,
+        "Telugu": 0.999945878982544,
+        "Marathi": 5.834787771163974e-06
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.999945878982544
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.9351857645233395e-06,
+        "Hindi": 3.084899162786314e-07,
+        "Tamil": 5.160526939107513e-07,
+        "Telugu": 0.9999728202819824,
+        "Marathi": 6.640904643973045e-07
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9999728202819824
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.0803383929669508e-06,
+        "Hindi": 1.9330612133217073e-07,
+        "Tamil": 7.121959697542479e-07,
+        "Telugu": 0.9999773502349854,
+        "Marathi": 2.7700227178684145e-07
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9999773502349854
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 9.672199894339428e-07,
+        "Hindi": 4.6671675590914674e-07,
+        "Tamil": 6.072667702028411e-07,
+        "Telugu": 0.9999704360961914,
+        "Marathi": 4.1799452787927294e-07
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9999704360961914
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 6.9451762101380154e-06,
+        "Hindi": 2.0411859225077933e-07,
+        "Tamil": 1.3938933989265934e-06,
+        "Telugu": 0.9999781847000122,
+        "Marathi": 5.419734065981174e-07
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9999781847000122
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 2.0145114376646234e-06,
+        "Hindi": 2.2816772116129869e-07,
+        "Tamil": 7.063551947794622e-07,
+        "Telugu": 0.9999822378158569,
+        "Marathi": 1.7044993683157372e-07
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9999822378158569
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 7.725660907453857e-06,
+        "Hindi": 1.1939821433770703e-06,
+        "Tamil": 2.0945790311088786e-06,
+        "Telugu": 0.9998488426208496,
+        "Marathi": 1.7060797290469054e-06
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9998488426208496
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 5.766643880633637e-06,
+        "Hindi": 4.4980509983361117e-07,
+        "Tamil": 8.058438538682822e-07,
+        "Telugu": 0.9999704360961914,
+        "Marathi": 4.867349048254255e-07
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9999704360961914
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.4142076906864531e-05,
+        "Hindi": 1.6558561810597894e-06,
+        "Tamil": 1.067687389877392e-05,
+        "Telugu": 0.9998018145561218,
+        "Marathi": 9.61485602601897e-06
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9998018145561218
+    },
+    {
+      "actual": "Telugu",
+      "pred": "Telugu",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 4.017732135253027e-05,
+        "Hindi": 1.7825474287747056e-06,
+        "Tamil": 9.322853293269873e-05,
+        "Telugu": 0.9985607266426086,
+        "Marathi": 1.2299542504479177e-05
+      },
+      "top_overall": "tel",
+      "top_overall_prob": 0.9985607266426086
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 6.414193649106892e-06,
+        "Hindi": 3.0504315873258747e-05,
+        "Tamil": 6.015939675307891e-07,
+        "Telugu": 7.171796369220829e-06,
+        "Marathi": 0.9997050166130066
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.9997050166130066
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.4188197383191437e-05,
+        "Hindi": 6.182790002640104e-06,
+        "Tamil": 2.439673494336603e-07,
+        "Telugu": 1.2142140803916845e-05,
+        "Marathi": 0.9999324083328247
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.9999324083328247
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 1.95340999198379e-05,
+        "Hindi": 3.747163282241672e-05,
+        "Tamil": 1.0536746231082361e-06,
+        "Telugu": 1.3602734725282062e-05,
+        "Marathi": 0.9995962977409363
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.9995962977409363
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 2.416861207166221e-05,
+        "Hindi": 3.891019332513679e-06,
+        "Tamil": 2.5750989607331576e-07,
+        "Telugu": 3.634652239270508e-05,
+        "Marathi": 0.999893307685852
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.999893307685852
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 5.993553713778965e-06,
+        "Hindi": 9.16680073714815e-06,
+        "Tamil": 1.68843655501405e-07,
+        "Telugu": 3.900578121829312e-06,
+        "Marathi": 0.9999256134033203
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.9999256134033203
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 6.262779152166331e-06,
+        "Hindi": 1.9718054318218492e-05,
+        "Tamil": 1.9527101358107757e-07,
+        "Telugu": 1.8439809537085239e-06,
+        "Marathi": 0.999923586845398
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.999923586845398
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 3.870188083965331e-05,
+        "Hindi": 1.9922816136386245e-05,
+        "Tamil": 2.582008278295689e-07,
+        "Telugu": 2.7959944418398663e-05,
+        "Marathi": 0.9998433589935303
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.9998433589935303
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.0001609108003322035,
+        "Hindi": 0.00015621702186763287,
+        "Tamil": 1.2810637599613983e-06,
+        "Telugu": 9.985234646592289e-05,
+        "Marathi": 0.998723566532135
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.998723566532135
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 7.951684892759658e-06,
+        "Hindi": 8.22033325675875e-06,
+        "Tamil": 3.0205046641640365e-07,
+        "Telugu": 7.471469871234149e-06,
+        "Marathi": 0.9999330043792725
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.9999330043792725
+    },
+    {
+      "actual": "Marathi",
+      "pred": "Marathi",
+      "correct": true,
+      "target_probs": {
+        "Kannada": 0.0001265666651306674,
+        "Hindi": 0.0007210774347186089,
+        "Tamil": 6.167498668219196e-06,
+        "Telugu": 0.0002409680309938267,
+        "Marathi": 0.9919535517692566
+      },
+      "top_overall": "mar",
+      "top_overall_prob": 0.9919535517692566
+    }
+  ]
+}

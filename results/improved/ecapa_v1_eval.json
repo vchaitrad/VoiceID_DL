@@ -1,0 +1,118 @@
+{
+  "checkpoint": "C:\\Users\\PowerX\\Documents\\Default Project\\VoiceID_From_Scratch\\experiments\\ecapa_tdnn_scratch\\full\\checkpoints\\best_checkpoint.pt",
+  "best_epoch": 20,
+  "best_val_macro_f1": 0.5700726405752848,
+  "params": 3469485,
+  "cfg": {
+    "channels": 384,
+    "emb_dim": 256,
+    "num_classes": 5
+  },
+  "val": {
+    "loss": 1.075351155325513,
+    "accuracy": 0.5713463751438435,
+    "macro_precision": 0.6170235810775943,
+    "macro_recall": 0.5840121392830169,
+    "macro_f1": 0.5700726405752848,
+    "balanced_accuracy": 0.5840121392830169,
+    "per_language_recall": {
+      "Kannada": 0.39402173913043476,
+      "Hindi": 0.5397489539748954,
+      "Tamil": 0.7984084880636605,
+      "Telugu": 0.819935691318328,
+      "Marathi": 0.36794582392776526
+    },
+    "confusion_matrix": [
+      [
+        145,
+        3,
+        46,
+        141,
+        33
+      ],
+      [
+        2,
+        129,
+        24,
+        41,
+        43
+      ],
+      [
+        33,
+        4,
+        301,
+        27,
+        12
+      ],
+      [
+        9,
+        5,
+        17,
+        255,
+        25
+      ],
+      [
+        21,
+        46,
+        30,
+        183,
+        163
+      ]
+    ],
+    "n": 1738
+  },
+  "test": {
+    "loss": 1.0913816808438543,
+    "accuracy": 0.55248950209958,
+    "macro_precision": 0.6264231302027943,
+    "macro_recall": 0.6002898326350257,
+    "macro_f1": 0.573147528209709,
+    "balanced_accuracy": 0.6002898326350257,
+    "per_language_recall": {
+      "Kannada": 0.4128878281622912,
+      "Hindi": 0.6052631578947368,
+      "Tamil": 0.7851099830795262,
+      "Telugu": 0.8050847457627118,
+      "Marathi": 0.3931034482758621
+    },
+    "confusion_matrix": [
+      [
+        346,
+        4,
+        94,
+        335,
+        59
+      ],
+      [
+        4,
+        253,
+        27,
+        62,
+        72
+      ],
+      [
+        38,
+        6,
+        464,
+        66,
+        17
+      ],
+      [
+        18,
+        4,
+        26,
+        380,
+        44
+      ],
+      [
+        74,
+        81,
+        45,
+        416,
+        399
+      ]
+    ],
+    "n": 3334
+  },
+  "inference_sec_per_recording": 0.0134494740410182
+}

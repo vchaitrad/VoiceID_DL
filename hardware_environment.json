@@ -1,0 +1,56 @@
+{
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64"
+  },
+  "python": {
+    "version": "3.12.10",
+    "executable": "C:\\Users\\PowerX\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"
+  },
+  "cpu": {
+    "logical_cores": 16,
+    "physical_cores": 10,
+    "frequency_hz": 2500.0
+  },
+  "ram": {
+    "total_bytes": 34112958464,
+    "available_bytes": 24753913856,
+    "total_gb": 31.77,
+    "available_gb": 23.05
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Ti",
+    "driver_version": "617.42",
+    "model": "NVIDIA GeForce RTX 5060 Ti",
+    "memory_total_mb": 16311.0,
+    "memory_used_mb": 929.0
+  },
+  "cuda": {
+    "available": true,
+    "device_count": 1,
+    "cuda_version": "13.0",
+    "cuda_available_device": "NVIDIA GeForce RTX 5060 Ti"
+  },
+  "disk": {
+    "total_gb": 451.98,
+    "free_gb": 26.88,
+    "used_gb": 425.1
+  },
+  "python_packages_dir": "C:\\Users\\PowerX\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages",
+  "existing_virtualenvs": [],
+  "python_packages": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "librosa": "1.0.1",
+    "soundfile": "0.14.0",
+    "datasets": "5.2.0",
+    "optuna": "5.1.0",
+    "streamlit": "1.68.0",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.1",
+    "sklearn": "1.10.0",
+    "seaborn": "0.13.2"
+  }
+}

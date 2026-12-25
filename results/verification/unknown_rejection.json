@@ -1,0 +1,27 @@
+{
+  "n": 45,
+  "rejection_rate": 1.0,
+  "false_accept_rate": 0.0,
+  "by_name_prefix": {
+    "pink_noise": {
+      "n": 10,
+      "rejection_rate": 1.0
+    },
+    "silence": {
+      "n": 10,
+      "rejection_rate": 1.0
+    },
+    "tone": {
+      "n": 5,
+      "rejection_rate": 1.0
+    },
+    "very_short": {
+      "n": 10,
+      "rejection_rate": 1.0
+    },
+    "white_noise": {
+      "n": 10,
+      "rejection_rate": 1.0
+    }
+  }
+}

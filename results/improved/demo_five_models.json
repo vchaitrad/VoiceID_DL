@@ -1,0 +1,47 @@
+[
+  {
+    "file": "hi_in_demo.wav",
+    "mms": "Hindi",
+    "mms_conf": 0.9999,
+    "xlsr_head": "Hindi",
+    "xlsr_conf": 0.639,
+    "deep_cnn": "Kannada",
+    "deep_cnn_calib_conf": 0.289
+  },
+  {
+    "file": "kn_in_demo.wav",
+    "mms": "Kannada",
+    "mms_conf": 1.0,
+    "xlsr_head": "Telugu",
+    "xlsr_conf": 0.5186,
+    "deep_cnn": "Hindi",
+    "deep_cnn_calib_conf": 0.2166
+  },
+  {
+    "file": "mr_in_demo.wav",
+    "mms": "Marathi",
+    "mms_conf": 0.9996,
+    "xlsr_head": "Hindi",
+    "xlsr_conf": 0.3548,
+    "deep_cnn": "Hindi",
+    "deep_cnn_calib_conf": 0.4924
+  },
+  {
+    "file": "ta_in_demo.wav",
+    "mms": "Tamil",
+    "mms_conf": 1.0,
+    "xlsr_head": "Tamil",
+    "xlsr_conf": 0.9918,
+    "deep_cnn": "Hindi",
+    "deep_cnn_calib_conf": 0.2789
+  },
+  {
+    "file": "te_in_demo.wav",
+    "mms": "Telugu",
+    "mms_conf": 1.0,
+    "xlsr_head": "Telugu",
+    "xlsr_conf": 0.5915,
+    "deep_cnn": "Telugu",
+    "deep_cnn_calib_conf": 0.3216
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "deep_cnn_best": {
+    "lr": 0.0015572646457072334,
+    "dropout": 0.36761755652284445,
+    "weight_decay": 3.4933547626892014e-05,
+    "batch_size": 16,
+    "n_blocks": 4,
+    "base_filters": 32
+  },
+  "deep_cnn_best_value": 0.3161727444216686,
+  "cnn_bilstm_attention_best": {
+    "lr": 0.0015975127151709539,
+    "dropout": 0.2714705269556991,
+    "weight_decay": 2.9604170287205123e-05,
+    "batch_size": 32,
+    "lstm_hidden": 64,
+    "lstm_layers": 2
+  },
+  "cnn_bilstm_attention_best_value": 0.2169153009681335
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "model": "deep_cnn",
+    "condition": "baseline_ce",
+    "val_macro_f1": 0.2996792704825112,
+    "val_acc": 0.3264817401716224,
+    "val_bal_acc": 0.3522211348302466,
+    "val_macro_precision": 0.32344869424739864,
+    "val_macro_recall": 0.3522211348302466,
+    "epochs": 11,
+    "best_val_macro_f1_train": 0.2995448848176049
+  },
+  {
+    "model": "deep_cnn",
+    "condition": "class_weighted_ce",
+    "val_macro_f1": 0.31269153236071145,
+    "val_acc": 0.33286769107962483,
+    "val_bal_acc": 0.36115565729791765,
+    "val_macro_precision": 0.3159173005071607,
+    "val_macro_recall": 0.36115565729791765,
+    "epochs": 16,
+    "best_val_macro_f1_train": 0.3125464742738785
+  },
+  {
+    "model": "deep_cnn",
+    "condition": "balanced_sampling",
+    "val_macro_f1": 0.3034809794710589,
+    "val_acc": 0.3181001796048693,
+    "val_bal_acc": 0.349854215235899,
+    "val_macro_precision": 0.4094309796759374,
+    "val_macro_recall": 0.349854215235899,
+    "epochs": 15,
+    "best_val_macro_f1_train": 0.30350582089672395
+  },
+  {
+    "model": "cnn_bilstm_attention",
+    "condition": "baseline_ce",
+    "val_macro_f1": 0.2452801744750001,
+    "val_acc": 0.2610257433645979,
+    "val_bal_acc": 0.27485999490679414,
+    "val_macro_precision": 0.23319972984734375,
+    "val_macro_recall": 0.27485999490679414,
+    "epochs": 13,
+    "best_val_macro_f1_train": 0.24668265463217426
+  },
+  {
+    "model": "cnn_bilstm_attention",
+    "condition": "class_weighted_ce",
+    "val_macro_f1": 0.26632716867237305,
+    "val_acc": 0.27319896228297746,
+    "val_bal_acc": 0.2924475176173954,
+    "val_macro_precision": 0.2700378665904855,
+    "val_macro_recall": 0.2924475176173954,
+    "epochs": 20,
+    "best_val_macro_f1_train": 0.26638478675528854
+  },
+  {
+    "model": "cnn_bilstm_attention",
+    "condition": "balanced_sampling",
+    "val_macro_f1": 0.2606799679510124,
+    "val_acc": 0.26840949910197565,
+    "val_bal_acc": 0.2902607677571073,
+    "val_macro_precision": 0.2634869635943216,
+    "val_macro_recall": 0.2902607677571073,
+    "epochs": 13,
+    "best_val_macro_f1_train": 0.2599921966797663
+  }
+]

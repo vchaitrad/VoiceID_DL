@@ -1,0 +1,121 @@
+[
+  {
+    "file": "Te.ogg",
+    "dur": 3.57,
+    "prediction": "Telugu",
+    "confidence": 0.6376,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.6376429200172424
+      },
+      {
+        "label": "Kannada",
+        "prob": 0.17361515760421753
+      }
+    ]
+  },
+  {
+    "file": "hi_in_demo.wav",
+    "dur": 9.12,
+    "prediction": "Hindi",
+    "confidence": 0.7867,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.786680281162262
+      },
+      {
+        "label": "Kannada",
+        "prob": 0.09799838811159134
+      }
+    ]
+  },
+  {
+    "file": "kn_in_demo.wav",
+    "dur": 10.0,
+    "prediction": "Telugu",
+    "confidence": 0.4394,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.43944382667541504
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.24006079137325287
+      }
+    ]
+  },
+  {
+    "file": "mr_in_demo.wav",
+    "dur": 8.16,
+    "prediction": "Hindi",
+    "confidence": 0.397,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.39695242047309875
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.2881724238395691
+      }
+    ]
+  },
+  {
+    "file": "ta_in_demo.wav",
+    "dur": 7.8,
+    "prediction": "Hindi",
+    "confidence": 0.6791,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.6791405081748962
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.157486230134964
+      }
+    ]
+  },
+  {
+    "file": "te_in_demo.wav",
+    "dur": 8.28,
+    "prediction": "Telugu",
+    "confidence": 0.4091,
+    "ambiguous": true,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.4091345965862274
+      },
+      {
+        "label": "Tamil",
+        "prob": 0.31929513812065125
+      }
+    ]
+  },
+  {
+    "file": "test.wav",
+    "dur": 26.16,
+    "prediction": "Kannada",
+    "confidence": 0.7655,
+    "ambiguous": false,
+    "top2": [
+      {
+        "label": "Kannada",
+        "prob": 0.7655457258224487
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.17753912508487701
+      }
+    ]
+  }
+]

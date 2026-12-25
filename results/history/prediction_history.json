@@ -1,0 +1,718 @@
+[
+  {
+    "id": "51e23f2b-bcbb-4f06-af74-a48106bc013e",
+    "time": "2026-12-25 18:58:40",
+    "file": "AUD-20261221-WA0006.wav",
+    "type": "multilingual",
+    "prediction": "Hindi, Telugu",
+    "confidence": 0.7660234789995531,
+    "confidence_note": "duration-weighted mean of speech-segment confidence (silence excluded)",
+    "ambiguous": false,
+    "duration_sec": 15.808,
+    "mode": "vad_region",
+    "detected_languages": [
+      "Hindi",
+      "Telugu"
+    ],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.81,
+        "duration": 1.81,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 1.81,
+        "end": 2.55,
+        "duration": 0.74,
+        "prediction": "Hindi",
+        "confidence": 0.5012990832328796,
+        "confidence_mean": 0.5012990832328796,
+        "ambiguous": true,
+        "reason": "low_confidence_or_margin",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Hindi",
+            "prob": 0.5012990832328796
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.45625972747802734
+          }
+        ]
+      },
+      {
+        "start": 2.55,
+        "end": 2.91,
+        "duration": 0.36,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 2.91,
+        "end": 7.91,
+        "duration": 5.0,
+        "prediction": "Telugu",
+        "confidence": 0.8462809920310974,
+        "confidence_mean": 0.8462809920310974,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.8462809920310974
+          },
+          {
+            "label": "English",
+            "prob": 0.06447271257638931
+          }
+        ]
+      },
+      {
+        "start": 7.91,
+        "end": 8.64,
+        "duration": 0.73,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 8.64,
+        "end": 10.65,
+        "duration": 2.01,
+        "prediction": "Hindi",
+        "confidence": 0.9097194075584412,
+        "confidence_mean": 0.9097194075584412,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Hindi",
+            "prob": 0.9097194075584412
+          },
+          {
+            "label": "Telugu",
+            "prob": 0.03915892913937569
+          }
+        ]
+      },
+      {
+        "start": 10.65,
+        "end": 11.14,
+        "duration": 0.49,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 11.14,
+        "end": 12.46,
+        "duration": 1.32,
+        "prediction": "Marathi",
+        "confidence": 0.3916141390800476,
+        "confidence_mean": 0.3916141390800476,
+        "ambiguous": true,
+        "reason": "low_confidence_or_margin",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Marathi",
+            "prob": 0.3916141390800476
+          },
+          {
+            "label": "Tamil",
+            "prob": 0.2657568156719208
+          }
+        ]
+      },
+      {
+        "start": 12.46,
+        "end": 13.8,
+        "duration": 1.34,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      }
+    ]
+  },
+  {
+    "id": "f1904fb7-d58e-41c9-81de-76ae0805e804",
+    "time": "2026-12-25 18:57:31",
+    "file": "urdu_urdu_voicecommands_speechdata_sample_wav_010-02333.wav",
+    "type": "single",
+    "prediction": "Hindi",
+    "confidence": 0.735786497592926,
+    "ambiguous": false,
+    "duration_sec": 5.84,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.735786497592926
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.2032458633184433
+      }
+    ]
+  },
+  {
+    "id": "9e4026d2-ba27-4ba9-ba96-7ace7049750a",
+    "time": "2026-12-25 18:46:25",
+    "file": "Tamil_Marathi.wav",
+    "type": "multilingual",
+    "prediction": "Tamil, Marathi",
+    "confidence": 0.8528196528759969,
+    "confidence_note": "duration-weighted mean of speech-segment confidence (silence excluded)",
+    "ambiguous": false,
+    "duration_sec": 6.8509375,
+    "mode": "vad_region",
+    "detected_languages": [
+      "Tamil",
+      "Marathi"
+    ],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.53,
+        "duration": 0.53,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 0.53,
+        "end": 2.54,
+        "duration": 2.01,
+        "prediction": "Tamil",
+        "confidence": 0.9222186803817749,
+        "confidence_mean": 0.9222186803817749,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Tamil",
+            "prob": 0.9222186803817749
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.05157274007797241
+          }
+        ]
+      },
+      {
+        "start": 2.54,
+        "end": 4.28,
+        "duration": 1.74,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 4.28,
+        "end": 6.61,
+        "duration": 2.33,
+        "prediction": "Marathi",
+        "confidence": 0.7929518222808838,
+        "confidence_mean": 0.7929518222808838,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Marathi",
+            "prob": 0.7929518222808838
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.09576483070850372
+          }
+        ]
+      },
+      {
+        "start": 6.61,
+        "end": 6.851,
+        "duration": 0.241,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      }
+    ]
+  },
+  {
+    "id": "79cde20e-2f92-4077-8b27-ee4de0f983cc",
+    "time": "2026-12-25 18:45:58",
+    "file": "Kannada_Marathi_Tamil_Telugu.wav",
+    "type": "multilingual",
+    "prediction": "Kannada, Tamil, Telugu, Marathi",
+    "confidence": 0.7137973308563234,
+    "confidence_note": "duration-weighted mean of speech-segment confidence (silence excluded)",
+    "ambiguous": false,
+    "duration_sec": 14.8509375,
+    "mode": "vad_region",
+    "detected_languages": [
+      "Kannada",
+      "Tamil",
+      "Telugu",
+      "Marathi"
+    ],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.8,
+        "duration": 0.8,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 0.8,
+        "end": 3.24,
+        "duration": 2.44,
+        "prediction": "Kannada",
+        "confidence": 0.592932403087616,
+        "confidence_mean": 0.592932403087616,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Kannada",
+            "prob": 0.592932403087616
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.18964219093322754
+          }
+        ]
+      },
+      {
+        "start": 3.24,
+        "end": 4.79,
+        "duration": 1.55,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 4.79,
+        "end": 7.12,
+        "duration": 2.33,
+        "prediction": "Marathi",
+        "confidence": 0.7764154672622681,
+        "confidence_mean": 0.7764154672622681,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Marathi",
+            "prob": 0.7764154672622681
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.1087193638086319
+          }
+        ]
+      },
+      {
+        "start": 7.12,
+        "end": 8.09,
+        "duration": 0.97,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 8.09,
+        "end": 10.09,
+        "duration": 2.0,
+        "prediction": "Tamil",
+        "confidence": 0.9256932139396667,
+        "confidence_mean": 0.9256932139396667,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Tamil",
+            "prob": 0.9256932139396667
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.04915585368871689
+          }
+        ]
+      },
+      {
+        "start": 10.09,
+        "end": 12.1,
+        "duration": 2.01,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 12.1,
+        "end": 14.12,
+        "duration": 2.02,
+        "prediction": "Telugu",
+        "confidence": 0.5777668356895447,
+        "confidence_mean": 0.5777668356895447,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.5777668356895447
+          },
+          {
+            "label": "Tamil",
+            "prob": 0.2075437605381012
+          }
+        ]
+      },
+      {
+        "start": 14.12,
+        "end": 14.34,
+        "duration": 0.22,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      }
+    ]
+  },
+  {
+    "id": "de0bcd83-cbfa-4c4c-ac60-38ba0a4ffa8c",
+    "time": "2026-12-25 18:45:28",
+    "file": "urdu_urdu_voicecommands_speechdata_sample_wav_010-02333.wav",
+    "type": "single",
+    "prediction": "Hindi",
+    "confidence": 0.735786497592926,
+    "ambiguous": false,
+    "duration_sec": 5.84,
+    "top2": [
+      {
+        "label": "Hindi",
+        "prob": 0.735786497592926
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.2032458633184433
+      }
+    ]
+  },
+  {
+    "id": "69058108-fc8d-4732-ac71-a34514231998",
+    "time": "2026-12-25 18:45:14",
+    "file": "tamil_tamil_voicecommands_speechdata_sample_wav_010-05477.wav",
+    "type": "single",
+    "prediction": "Tamil",
+    "confidence": 0.8801087737083435,
+    "ambiguous": false,
+    "duration_sec": 3.0709375,
+    "top2": [
+      {
+        "label": "Tamil",
+        "prob": 0.8801087737083435
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.09807274490594864
+      }
+    ]
+  },
+  {
+    "id": "3cc5dfed-b221-40a8-b89d-dbc57b8cc275",
+    "time": "2026-12-25 18:44:58",
+    "file": "telugu_telugu_voicecommands_speechdata_sample_wav_008-04979.wav",
+    "type": "single",
+    "prediction": "Telugu",
+    "confidence": 0.7354829907417297,
+    "ambiguous": false,
+    "duration_sec": 4.02,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.7354829907417297
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.10005819797515869
+      }
+    ]
+  },
+  {
+    "id": "6b5a6819-834f-4a59-a594-2e59ac9ad3a4",
+    "time": "2026-12-25 16:43:01",
+    "file": "Kannada_Marathi_Tamil_Telugu.wav",
+    "type": "multilingual",
+    "prediction": "Kannada, Tamil, Telugu, Marathi",
+    "confidence": 0.7137973308563234,
+    "confidence_note": "duration-weighted mean of speech-segment confidence (silence excluded)",
+    "ambiguous": false,
+    "duration_sec": 14.8509375,
+    "mode": "vad_region",
+    "detected_languages": [
+      "Kannada",
+      "Tamil",
+      "Telugu",
+      "Marathi"
+    ],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.8,
+        "duration": 0.8,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 0.8,
+        "end": 3.24,
+        "duration": 2.44,
+        "prediction": "Kannada",
+        "confidence": 0.592932403087616,
+        "confidence_mean": 0.592932403087616,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Kannada",
+            "prob": 0.592932403087616
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.18964219093322754
+          }
+        ]
+      },
+      {
+        "start": 3.24,
+        "end": 4.79,
+        "duration": 1.55,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 4.79,
+        "end": 7.12,
+        "duration": 2.33,
+        "prediction": "Marathi",
+        "confidence": 0.7764154672622681,
+        "confidence_mean": 0.7764154672622681,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Marathi",
+            "prob": 0.7764154672622681
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.1087193638086319
+          }
+        ]
+      },
+      {
+        "start": 7.12,
+        "end": 8.09,
+        "duration": 0.97,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 8.09,
+        "end": 10.09,
+        "duration": 2.0,
+        "prediction": "Tamil",
+        "confidence": 0.9256932139396667,
+        "confidence_mean": 0.9256932139396667,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Tamil",
+            "prob": 0.9256932139396667
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.04915585368871689
+          }
+        ]
+      },
+      {
+        "start": 10.09,
+        "end": 12.1,
+        "duration": 2.01,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      },
+      {
+        "start": 12.1,
+        "end": 14.12,
+        "duration": 2.02,
+        "prediction": "Telugu",
+        "confidence": 0.5777668356895447,
+        "confidence_mean": 0.5777668356895447,
+        "ambiguous": false,
+        "reason": "confident",
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.5777668356895447
+          },
+          {
+            "label": "Tamil",
+            "prob": 0.2075437605381012
+          }
+        ]
+      },
+      {
+        "start": 14.12,
+        "end": 14.34,
+        "duration": 0.22,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "n_windows": 1
+      }
+    ]
+  },
+  {
+    "id": "b6293376-8e72-41eb-9cd5-53e4f4595915",
+    "time": "2026-12-25 16:21:12",
+    "file": "Kannada_Marathi_Tamil_Telugu.wav",
+    "type": "multilingual",
+    "prediction": "Kannada, Tamil, Telugu, Marathi",
+    "confidence": null,
+    "ambiguous": false,
+    "duration_sec": 14.8509375,
+    "mode": "vad_region",
+    "detected_languages": [
+      "Kannada",
+      "Tamil",
+      "Telugu",
+      "Marathi"
+    ]
+  },
+  {
+    "id": "4c3cc7c3-e1aa-42ed-81c8-f7e1cd064e41",
+    "time": "2026-12-25 16:20:57",
+    "file": "Kannada_Marathi_Tamil_Telugu.wav",
+    "type": "multilingual",
+    "prediction": "Tamil, Telugu, Marathi",
+    "confidence": null,
+    "ambiguous": false,
+    "duration_sec": 14.8509375,
+    "mode": "fixed_window",
+    "detected_languages": [
+      "Tamil",
+      "Telugu",
+      "Marathi"
+    ]
+  },
+  {
+    "id": "519e33e1-3651-4935-b629-1de87870179b",
+    "time": "2026-12-25 16:20:18",
+    "file": "kannada_kannada_voicecommands_speechdata_sample_wav_003-00214.wav",
+    "type": "single",
+    "prediction": "Kannada",
+    "confidence": 0.6178413033485413,
+    "ambiguous": false,
+    "duration_sec": 3.58,
+    "top2": [
+      {
+        "label": "Kannada",
+        "prob": 0.6178413033485413
+      },
+      {
+        "label": "Marathi",
+        "prob": 0.21703101694583893
+      }
+    ]
+  },
+  {
+    "id": "f78e3edb-933c-4795-a069-c5a010fc96f6",
+    "time": "2026-12-25 16:18:37",
+    "file": "Kannada_Telugu.wav",
+    "type": "multilingual",
+    "prediction": "Kannada, Telugu",
+    "confidence": null,
+    "ambiguous": false,
+    "duration_sec": 7.8,
+    "mode": "vad_region",
+    "detected_languages": [
+      "Kannada",
+      "Telugu"
+    ]
+  }
+]

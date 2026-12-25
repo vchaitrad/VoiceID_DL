@@ -1,0 +1,22 @@
+{
+  "n": 48,
+  "exact_set": 0.0833,
+  "seg_acc": 0.316,
+  "per_kind": {
+    "pair": {
+      "n": 30,
+      "exact_set": 0.1333,
+      "seg_acc": 0.35
+    },
+    "triple": {
+      "n": 6,
+      "exact_set": 0.0,
+      "seg_acc": 0.2778
+    },
+    "single": {
+      "n": 12,
+      "exact_set": 0.0,
+      "seg_acc": 0.25
+    }
+  }
+}

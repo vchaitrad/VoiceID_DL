@@ -1,0 +1,638 @@
+{
+  "file": "C:\\Users\\PowerX\\Downloads\\AUD-20261221-WA0006.wav",
+  "duration_sec": 15.808,
+  "whole_utterance": {
+    "prediction": "Telugu",
+    "confidence": 0.32618266344070435,
+    "ambiguous": true,
+    "reason": "low_confidence_or_margin",
+    "pair_hint": null,
+    "top2": [
+      {
+        "label": "Telugu",
+        "prob": 0.32618266344070435
+      },
+      {
+        "label": "English",
+        "prob": 0.30906733870506287
+      }
+    ],
+    "mean_probs": {
+      "Kannada": 0.0033303340896964073,
+      "Hindi": 0.1178734079003334,
+      "Tamil": 0.14666037261486053,
+      "Telugu": 0.32618266344070435,
+      "Marathi": 0.09688586741685867,
+      "English": 0.30906733870506287
+    },
+    "logits": [
+      -3.096465826034546,
+      0.4700726568698883,
+      0.6885807514190674,
+      1.4879188537597656,
+      0.27399495244026184,
+      1.4340204000473022
+    ],
+    "model": "VoiceID scratch ensemble (ECAPA-v7-segment-multilingual 1.00, val-calibrated)",
+    "device": "cpu",
+    "feature_key": "logmel80_cmvn_varlen",
+    "note": "Trained entirely from scratch; validation macro-F1 0.6926; score is softmax, not a guarantee of correctness."
+  },
+  "multilingual": {
+    "windows": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "duration": 3.0,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "ambiguous": false,
+        "reason": "no_speech",
+        "top2": [],
+        "mean_probs": {},
+        "speech": false
+      },
+      {
+        "start": 1.0,
+        "end": 4.0,
+        "duration": 3.0,
+        "prediction": "Ambiguous/Unknown",
+        "raw_prediction": "English",
+        "confidence": 0.4514167010784149,
+        "ambiguous": true,
+        "reason": "low_confidence_or_margin",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "English",
+            "prob": 0.4514167010784149
+          },
+          {
+            "label": "Telugu",
+            "prob": 0.41231781244277954
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.00014703658234793693,
+          "Hindi": 0.07656829804182053,
+          "Tamil": 0.00883216131478548,
+          "Telugu": 0.41231781244277954,
+          "Marathi": 0.05071789026260376,
+          "English": 0.4514167010784149
+        },
+        "speech": true
+      },
+      {
+        "start": 2.0,
+        "end": 5.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.6509914994239807,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.6509914994239807
+          },
+          {
+            "label": "English",
+            "prob": 0.3174649178981781
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 3.0058721677050926e-05,
+          "Hindi": 0.023068804293870926,
+          "Tamil": 0.005431731231510639,
+          "Telugu": 0.6509914994239807,
+          "Marathi": 0.0030129742808640003,
+          "English": 0.3174649178981781
+        },
+        "speech": true
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.9574410319328308,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.9574410319328308
+          },
+          {
+            "label": "English",
+            "prob": 0.030757363885641098
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 3.292151086498052e-05,
+          "Hindi": 0.005671091843396425,
+          "Tamil": 0.002651970135048032,
+          "Telugu": 0.9574410319328308,
+          "Marathi": 0.003445602487772703,
+          "English": 0.030757363885641098
+        },
+        "speech": true
+      },
+      {
+        "start": 4.0,
+        "end": 7.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.9745400547981262,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.9745400547981262
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.008885109797120094
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.00016956255421973765,
+          "Hindi": 0.004403614439070225,
+          "Tamil": 0.00433901185169816,
+          "Telugu": 0.9745400547981262,
+          "Marathi": 0.008885109797120094,
+          "English": 0.007662668824195862
+        },
+        "speech": true
+      },
+      {
+        "start": 5.0,
+        "end": 8.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.9381476640701294,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.9381476640701294
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.02850128524005413
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.00023280172899831086,
+          "Hindi": 0.0050540463998913765,
+          "Tamil": 0.004798901733011007,
+          "Telugu": 0.9381476640701294,
+          "Marathi": 0.02850128524005413,
+          "English": 0.023265326395630836
+        },
+        "speech": true
+      },
+      {
+        "start": 6.0,
+        "end": 9.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.7845277786254883,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.7845277786254883
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.09857964515686035
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.00114051578566432,
+          "Hindi": 0.09857964515686035,
+          "Tamil": 0.02053128369152546,
+          "Telugu": 0.7845277786254883,
+          "Marathi": 0.03512749448418617,
+          "English": 0.060093291103839874
+        },
+        "speech": true
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "duration": 3.0,
+        "prediction": "Ambiguous/Unknown",
+        "raw_prediction": "Telugu",
+        "confidence": 0.4186559319496155,
+        "ambiguous": true,
+        "reason": "low_confidence_or_margin",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.4186559319496155
+          },
+          {
+            "label": "English",
+            "prob": 0.26933881640434265
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.0006763894343748689,
+          "Hindi": 0.1527865082025528,
+          "Tamil": 0.1073591560125351,
+          "Telugu": 0.4186559319496155,
+          "Marathi": 0.051183149218559265,
+          "English": 0.26933881640434265
+        },
+        "speech": true
+      },
+      {
+        "start": 8.0,
+        "end": 11.0,
+        "duration": 3.0,
+        "prediction": "Hindi",
+        "raw_prediction": "Hindi",
+        "confidence": 0.5510087609291077,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Hindi",
+            "prob": 0.5510087609291077
+          },
+          {
+            "label": "Telugu",
+            "prob": 0.2937479615211487
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.000472496438305825,
+          "Hindi": 0.5510087609291077,
+          "Tamil": 0.07730797678232193,
+          "Telugu": 0.2937479615211487,
+          "Marathi": 0.03433969244360924,
+          "English": 0.04312312230467796
+        },
+        "speech": true
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "duration": 3.0,
+        "prediction": "Ambiguous/Unknown",
+        "raw_prediction": "Telugu",
+        "confidence": 0.4848126769065857,
+        "ambiguous": true,
+        "reason": "low_confidence_or_margin",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.4848126769065857
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.2979445159435272
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.0005639455048367381,
+          "Hindi": 0.2979445159435272,
+          "Tamil": 0.11864156275987625,
+          "Telugu": 0.4848126769065857,
+          "Marathi": 0.06166354566812515,
+          "English": 0.03637373074889183
+        },
+        "speech": true
+      },
+      {
+        "start": 10.0,
+        "end": 13.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.5879936218261719,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.5879936218261719
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.2828385531902313
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.0028036923613399267,
+          "Hindi": 0.2828385531902313,
+          "Tamil": 0.0319855771958828,
+          "Telugu": 0.5879936218261719,
+          "Marathi": 0.0676550641655922,
+          "English": 0.026723463088274002
+        },
+        "speech": true
+      },
+      {
+        "start": 11.0,
+        "end": 14.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.7417820692062378,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.7417820692062378
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.08856238424777985
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.007957002148032188,
+          "Hindi": 0.08856238424777985,
+          "Tamil": 0.07179137319326401,
+          "Telugu": 0.7417820692062378,
+          "Marathi": 0.055452339351177216,
+          "English": 0.0344548225402832
+        },
+        "speech": true
+      },
+      {
+        "start": 12.0,
+        "end": 15.0,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.8796043395996094,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.8796043395996094
+          },
+          {
+            "label": "Tamil",
+            "prob": 0.05016397684812546
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.00284192874096334,
+          "Hindi": 0.02017829939723015,
+          "Tamil": 0.05016397684812546,
+          "Telugu": 0.8796043395996094,
+          "Marathi": 0.005077715963125229,
+          "English": 0.04213379696011543
+        },
+        "speech": true
+      },
+      {
+        "start": 12.808,
+        "end": 15.808,
+        "duration": 3.0,
+        "prediction": "Telugu",
+        "raw_prediction": "Telugu",
+        "confidence": 0.7422203421592712,
+        "ambiguous": false,
+        "reason": "confident",
+        "pair_hint": null,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.7422203421592712
+          },
+          {
+            "label": "Tamil",
+            "prob": 0.10044839978218079
+          }
+        ],
+        "mean_probs": {
+          "Kannada": 0.0019657607190310955,
+          "Hindi": 0.04222815856337547,
+          "Tamil": 0.10044839978218079,
+          "Telugu": 0.7422203421592712,
+          "Marathi": 0.017979813739657402,
+          "English": 0.0951574370265007
+        },
+        "speech": true
+      }
+    ],
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "duration": 1.0,
+        "prediction": "Silence/Noise",
+        "confidence": 1.0,
+        "confidence_mean": 1.0,
+        "n_windows": 1,
+        "top2": [],
+        "raw_prediction": null,
+        "mean_probs": {},
+        "ambiguous": false
+      },
+      {
+        "start": 1.0,
+        "end": 2.0,
+        "duration": 1.0,
+        "prediction": "Ambiguous/Unknown",
+        "confidence": 0.4514,
+        "confidence_mean": 0.4514,
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "English",
+            "prob": 0.4514167010784149
+          },
+          {
+            "label": "Telugu",
+            "prob": 0.41231781244277954
+          }
+        ],
+        "raw_prediction": "English",
+        "mean_probs": {
+          "Kannada": 0.00014703658234793693,
+          "Hindi": 0.07656829804182053,
+          "Tamil": 0.00883216131478548,
+          "Telugu": 0.41231781244277954,
+          "Marathi": 0.05071789026260376,
+          "English": 0.4514167010784149
+        },
+        "ambiguous": true
+      },
+      {
+        "start": 2.0,
+        "end": 9.0,
+        "duration": 7.0,
+        "prediction": "Telugu",
+        "confidence": 0.9567,
+        "confidence_mean": 0.8311142857142857,
+        "n_windows": 7,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.9745400547981262
+          },
+          {
+            "label": "Marathi",
+            "prob": 0.008885109797120094
+          }
+        ],
+        "raw_prediction": "Telugu",
+        "mean_probs": {
+          "Kannada": 0.00016956255421973765,
+          "Hindi": 0.004403614439070225,
+          "Tamil": 0.00433901185169816,
+          "Telugu": 0.9745400547981262,
+          "Marathi": 0.008885109797120094,
+          "English": 0.007662668824195862
+        },
+        "ambiguous": false
+      },
+      {
+        "start": 9.0,
+        "end": 10.0,
+        "duration": 1.0,
+        "prediction": "Ambiguous/Unknown",
+        "confidence": 0.4517,
+        "confidence_mean": 0.4517,
+        "n_windows": 1,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.4848126769065857
+          },
+          {
+            "label": "Hindi",
+            "prob": 0.2979445159435272
+          }
+        ],
+        "raw_prediction": "Telugu",
+        "mean_probs": {
+          "Kannada": 0.0005639455048367381,
+          "Hindi": 0.2979445159435272,
+          "Tamil": 0.11864156275987625,
+          "Telugu": 0.4848126769065857,
+          "Marathi": 0.06166354566812515,
+          "English": 0.03637373074889183
+        },
+        "ambiguous": true
+      },
+      {
+        "start": 10.0,
+        "end": 15.808,
+        "duration": 5.808,
+        "prediction": "Telugu",
+        "confidence": 0.8109,
+        "confidence_mean": 0.7219666666666665,
+        "n_windows": 6,
+        "top2": [
+          {
+            "label": "Telugu",
+            "prob": 0.8796043395996094
+          },
+          {
+            "label": "Tamil",
+            "prob": 0.05016397684812546
+          }
+        ],
+        "raw_prediction": "Telugu",
+        "mean_probs": {
+          "Kannada": 0.00284192874096334,
+          "Hindi": 0.02017829939723015,
+          "Tamil": 0.05016397684812546,
+          "Telugu": 0.8796043395996094,
+          "Marathi": 0.005077715963125229,
+          "English": 0.04213379696011543
+        },
+        "ambiguous": false
+      }
+    ],
+    "summary": {
+      "is_multilingual": false,
+      "detected_languages": [
+        "Telugu"
+      ],
+      "language_count": 1,
+      "total_speech_sec": 14.808,
+      "distribution_sec": {
+        "Telugu": 12.808,
+        "Ambiguous/Unknown": 2.0
+      },
+      "switch_count": 0,
+      "status": "Ambiguous",
+      "speech_ratio": 0.575,
+      "total_duration_sec": 15.808
+    },
+    "whole_utterance": {
+      "prediction": "Telugu",
+      "confidence": 0.32618266344070435,
+      "ambiguous": true,
+      "reason": "low_confidence_or_margin",
+      "pair_hint": null,
+      "top2": [
+        {
+          "label": "Telugu",
+          "prob": 0.32618266344070435
+        },
+        {
+          "label": "English",
+          "prob": 0.30906733870506287
+        }
+      ],
+      "mean_probs": {
+        "Kannada": 0.0033303340896964073,
+        "Hindi": 0.1178734079003334,
+        "Tamil": 0.14666037261486053,
+        "Telugu": 0.32618266344070435,
+        "Marathi": 0.09688586741685867,
+        "English": 0.30906733870506287
+      },
+      "logits": [
+        -3.096465826034546,
+        0.4700726568698883,
+        0.6885807514190674,
+        1.4879188537597656,
+        0.27399495244026184,
+        1.4340204000473022
+      ],
+      "model": "VoiceID scratch ensemble (ECAPA-v7-segment-multilingual 1.00, val-calibrated)",
+      "device": "cpu",
+      "feature_key": "logmel80_cmvn_varlen",
+      "note": "Trained entirely from scratch; validation macro-F1 0.6926; score is softmax, not a guarantee of correctness."
+    },
+    "params": {
+      "window_sec": 3.0,
+      "hop_sec": 1.0,
+      "conf_threshold": 0.55,
+      "conf_margin": 0.1
+    }
+  },
+  "note": "Diagnostic only. Confirmed languages by user: Kannada, Hindi, English. Not used for training/tuning."
+}

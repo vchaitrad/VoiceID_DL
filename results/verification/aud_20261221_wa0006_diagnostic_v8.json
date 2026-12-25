@@ -1,0 +1,396 @@
+{
+  "file": "C:\\Users\\PowerX\\Downloads\\AUD-20261221-WA0006.wav",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.52,
+      "dur": 0.52,
+      "label": "SIL",
+      "conf": 0.828
+    },
+    {
+      "start": 0.52,
+      "end": 0.58,
+      "dur": 0.06,
+      "label": "Tamil",
+      "conf": 0.399
+    },
+    {
+      "start": 0.58,
+      "end": 0.84,
+      "dur": 0.26,
+      "label": "SIL",
+      "conf": 0.446
+    },
+    {
+      "start": 0.84,
+      "end": 0.96,
+      "dur": 0.12,
+      "label": "Tamil",
+      "conf": 0.442
+    },
+    {
+      "start": 0.96,
+      "end": 0.98,
+      "dur": 0.02,
+      "label": "SIL",
+      "conf": 0.415
+    },
+    {
+      "start": 0.98,
+      "end": 1.0,
+      "dur": 0.02,
+      "label": "Tamil",
+      "conf": 0.41
+    },
+    {
+      "start": 1.0,
+      "end": 1.02,
+      "dur": 0.02,
+      "label": "SIL",
+      "conf": 0.414
+    },
+    {
+      "start": 1.02,
+      "end": 2.06,
+      "dur": 1.04,
+      "label": "Tamil",
+      "conf": 0.58
+    },
+    {
+      "start": 2.06,
+      "end": 2.08,
+      "dur": 0.02,
+      "label": "SIL",
+      "conf": 0.414
+    },
+    {
+      "start": 2.08,
+      "end": 2.66,
+      "dur": 0.58,
+      "label": "Tamil",
+      "conf": 0.493
+    },
+    {
+      "start": 2.66,
+      "end": 2.74,
+      "dur": 0.08,
+      "label": "SIL",
+      "conf": 0.378
+    },
+    {
+      "start": 2.74,
+      "end": 2.76,
+      "dur": 0.02,
+      "label": "Tamil",
+      "conf": 0.279
+    },
+    {
+      "start": 2.76,
+      "end": 2.98,
+      "dur": 0.22,
+      "label": "Telugu",
+      "conf": 0.301
+    },
+    {
+      "start": 2.98,
+      "end": 3.0,
+      "dur": 0.02,
+      "label": "Hindi",
+      "conf": 0.272
+    },
+    {
+      "start": 3.0,
+      "end": 5.34,
+      "dur": 2.34,
+      "label": "Telugu",
+      "conf": 0.565
+    },
+    {
+      "start": 5.34,
+      "end": 5.36,
+      "dur": 0.02,
+      "label": "Hindi",
+      "conf": 0.481
+    },
+    {
+      "start": 5.36,
+      "end": 5.48,
+      "dur": 0.12,
+      "label": "Telugu",
+      "conf": 0.519
+    },
+    {
+      "start": 5.48,
+      "end": 5.5,
+      "dur": 0.02,
+      "label": "Hindi",
+      "conf": 0.492
+    },
+    {
+      "start": 5.5,
+      "end": 5.54,
+      "dur": 0.04,
+      "label": "Telugu",
+      "conf": 0.488
+    },
+    {
+      "start": 5.54,
+      "end": 5.56,
+      "dur": 0.02,
+      "label": "Hindi",
+      "conf": 0.473
+    },
+    {
+      "start": 5.56,
+      "end": 5.72,
+      "dur": 0.16,
+      "label": "Telugu",
+      "conf": 0.507
+    },
+    {
+      "start": 5.72,
+      "end": 5.76,
+      "dur": 0.04,
+      "label": "Hindi",
+      "conf": 0.515
+    },
+    {
+      "start": 5.76,
+      "end": 5.86,
+      "dur": 0.1,
+      "label": "Telugu",
+      "conf": 0.498
+    },
+    {
+      "start": 5.86,
+      "end": 6.04,
+      "dur": 0.18,
+      "label": "Hindi",
+      "conf": 0.508
+    },
+    {
+      "start": 6.04,
+      "end": 6.06,
+      "dur": 0.02,
+      "label": "Telugu",
+      "conf": 0.478
+    },
+    {
+      "start": 6.06,
+      "end": 7.72,
+      "dur": 1.66,
+      "label": "Hindi",
+      "conf": 0.506
+    },
+    {
+      "start": 7.72,
+      "end": 8.74,
+      "dur": 1.02,
+      "label": "Tamil",
+      "conf": 0.592
+    },
+    {
+      "start": 8.74,
+      "end": 8.9,
+      "dur": 0.16,
+      "label": "Hindi",
+      "conf": 0.472
+    },
+    {
+      "start": 8.9,
+      "end": 8.92,
+      "dur": 0.02,
+      "label": "Tamil",
+      "conf": 0.474
+    },
+    {
+      "start": 8.92,
+      "end": 9.58,
+      "dur": 0.66,
+      "label": "Hindi",
+      "conf": 0.599
+    },
+    {
+      "start": 9.58,
+      "end": 9.9,
+      "dur": 0.32,
+      "label": "Tamil",
+      "conf": 0.397
+    },
+    {
+      "start": 9.9,
+      "end": 11.74,
+      "dur": 1.84,
+      "label": "Hindi",
+      "conf": 0.513
+    },
+    {
+      "start": 11.74,
+      "end": 11.78,
+      "dur": 0.04,
+      "label": "Telugu",
+      "conf": 0.387
+    },
+    {
+      "start": 11.78,
+      "end": 11.96,
+      "dur": 0.18,
+      "label": "Hindi",
+      "conf": 0.448
+    },
+    {
+      "start": 11.96,
+      "end": 12.86,
+      "dur": 0.9,
+      "label": "Telugu",
+      "conf": 0.514
+    },
+    {
+      "start": 12.86,
+      "end": 12.88,
+      "dur": 0.02,
+      "label": "SIL",
+      "conf": 0.465
+    },
+    {
+      "start": 12.88,
+      "end": 13.46,
+      "dur": 0.58,
+      "label": "Telugu",
+      "conf": 0.56
+    },
+    {
+      "start": 13.46,
+      "end": 13.5,
+      "dur": 0.04,
+      "label": "SIL",
+      "conf": 0.582
+    },
+    {
+      "start": 13.5,
+      "end": 13.92,
+      "dur": 0.42,
+      "label": "Telugu",
+      "conf": 0.578
+    },
+    {
+      "start": 13.92,
+      "end": 14.08,
+      "dur": 0.16,
+      "label": "SIL",
+      "conf": 0.699
+    },
+    {
+      "start": 14.08,
+      "end": 14.1,
+      "dur": 0.02,
+      "label": "Telugu",
+      "conf": 0.515
+    },
+    {
+      "start": 14.1,
+      "end": 14.2,
+      "dur": 0.1,
+      "label": "SIL",
+      "conf": 0.617
+    },
+    {
+      "start": 14.2,
+      "end": 14.24,
+      "dur": 0.04,
+      "label": "Telugu",
+      "conf": 0.403
+    },
+    {
+      "start": 14.24,
+      "end": 14.3,
+      "dur": 0.06,
+      "label": "SIL",
+      "conf": 0.465
+    },
+    {
+      "start": 14.3,
+      "end": 14.46,
+      "dur": 0.16,
+      "label": "Telugu",
+      "conf": 0.466
+    },
+    {
+      "start": 14.46,
+      "end": 14.5,
+      "dur": 0.04,
+      "label": "SIL",
+      "conf": 0.497
+    },
+    {
+      "start": 14.5,
+      "end": 14.54,
+      "dur": 0.04,
+      "label": "Telugu",
+      "conf": 0.432
+    },
+    {
+      "start": 14.54,
+      "end": 14.68,
+      "dur": 0.14,
+      "label": "SIL",
+      "conf": 0.71
+    },
+    {
+      "start": 14.68,
+      "end": 14.72,
+      "dur": 0.04,
+      "label": "Telugu",
+      "conf": 0.431
+    },
+    {
+      "start": 14.72,
+      "end": 14.82,
+      "dur": 0.1,
+      "label": "SIL",
+      "conf": 0.554
+    },
+    {
+      "start": 14.82,
+      "end": 14.84,
+      "dur": 0.02,
+      "label": "Telugu",
+      "conf": 0.405
+    },
+    {
+      "start": 14.84,
+      "end": 15.18,
+      "dur": 0.34,
+      "label": "SIL",
+      "conf": 0.617
+    },
+    {
+      "start": 15.18,
+      "end": 15.2,
+      "dur": 0.02,
+      "label": "Telugu",
+      "conf": 0.352
+    },
+    {
+      "start": 15.2,
+      "end": 15.8,
+      "dur": 0.6,
+      "label": "SIL",
+      "conf": 0.692
+    },
+    {
+      "start": 15.8,
+      "end": 15.82,
+      "dur": 0.02,
+      "label": "Telugu",
+      "conf": 0.367
+    }
+  ],
+  "lang_dur": {
+    "Tamil": 3.1999999999999997,
+    "Telugu": 5.299999999999999,
+    "Hindi": 4.8
+  },
+  "note": "v8 diagnostic only, not used for tuning"
+}

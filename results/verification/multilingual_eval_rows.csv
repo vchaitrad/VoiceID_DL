@@ -1,0 +1,49 @@
+file,kind,true_langs,pred_langs,exact_set,segment_acc,n_segments
+pair_Kannada_English_0.wav,pair,"['Kannada', 'English']",[],False,0.0,2
+pair_Kannada_English_1.wav,pair,"['Kannada', 'English']",['English'],False,0.5,2
+pair_Hindi_English_0.wav,pair,"['Hindi', 'English']","['Hindi', 'English']",True,0.5,2
+pair_Hindi_English_1.wav,pair,"['Hindi', 'English']",[],False,0.0,2
+pair_Tamil_English_0.wav,pair,"['Tamil', 'English']",['English'],False,0.5,2
+pair_Tamil_English_1.wav,pair,"['Tamil', 'English']",['Tamil'],False,0.5,2
+pair_Telugu_English_0.wav,pair,"['Telugu', 'English']",[],False,0.0,2
+pair_Telugu_English_1.wav,pair,"['Telugu', 'English']",[],False,0.0,2
+pair_Marathi_English_0.wav,pair,"['Marathi', 'English']",[],False,0.0,2
+pair_Marathi_English_1.wav,pair,"['Marathi', 'English']",[],False,0.0,2
+pair_Kannada_Hindi_0.wav,pair,"['Kannada', 'Hindi']",[],False,0.0,2
+pair_Kannada_Hindi_1.wav,pair,"['Kannada', 'Hindi']",['Telugu'],False,0.0,2
+pair_Kannada_Tamil_0.wav,pair,"['Kannada', 'Tamil']",[],False,0.0,2
+pair_Kannada_Tamil_1.wav,pair,"['Kannada', 'Tamil']",['Marathi'],False,0.0,2
+pair_Kannada_Telugu_0.wav,pair,"['Kannada', 'Telugu']",[],False,0.0,2
+pair_Kannada_Telugu_1.wav,pair,"['Kannada', 'Telugu']",[],False,0.0,2
+pair_Kannada_Marathi_0.wav,pair,"['Kannada', 'Marathi']",['Kannada'],False,0.0,2
+pair_Kannada_Marathi_1.wav,pair,"['Kannada', 'Marathi']",['Telugu'],False,0.0,2
+pair_Hindi_Tamil_0.wav,pair,"['Hindi', 'Tamil']",['Hindi'],False,0.5,2
+pair_Hindi_Tamil_1.wav,pair,"['Hindi', 'Tamil']",[],False,0.0,2
+pair_Hindi_Telugu_0.wav,pair,"['Hindi', 'Telugu']",[],False,0.0,2
+pair_Hindi_Telugu_1.wav,pair,"['Hindi', 'Telugu']",['Marathi'],False,0.0,2
+pair_Hindi_Marathi_0.wav,pair,"['Hindi', 'Marathi']",[],False,0.0,2
+pair_Hindi_Marathi_1.wav,pair,"['Hindi', 'Marathi']",[],False,0.0,2
+pair_Tamil_Telugu_0.wav,pair,"['Tamil', 'Telugu']",['Tamil'],False,0.5,2
+pair_Tamil_Telugu_1.wav,pair,"['Tamil', 'Telugu']",[],False,0.0,2
+pair_Tamil_Marathi_0.wav,pair,"['Tamil', 'Marathi']",[],False,0.0,2
+pair_Tamil_Marathi_1.wav,pair,"['Tamil', 'Marathi']",[],False,0.0,2
+pair_Telugu_Marathi_0.wav,pair,"['Telugu', 'Marathi']",['Telugu'],False,0.5,2
+pair_Telugu_Marathi_1.wav,pair,"['Telugu', 'Marathi']",[],False,0.0,2
+triple_Kannada_Hindi_English_0.wav,triple,"['Kannada', 'Hindi', 'English']",[],False,0.0,3
+triple_Kannada_Hindi_English_1.wav,triple,"['Kannada', 'Hindi', 'English']",[],False,0.0,3
+triple_Tamil_Telugu_English_0.wav,triple,"['Tamil', 'Telugu', 'English']",['Telugu'],False,0.3333333333333333,3
+triple_Tamil_Telugu_English_1.wav,triple,"['Tamil', 'Telugu', 'English']",[],False,0.0,3
+triple_Marathi_Hindi_English_0.wav,triple,"['Marathi', 'Hindi', 'English']",[],False,0.0,3
+triple_Marathi_Hindi_English_1.wav,triple,"['Marathi', 'Hindi', 'English']",['Hindi'],False,0.0,3
+single_Kannada_0.wav,single,['Kannada'],['Hindi'],False,0.0,1
+single_Kannada_1.wav,single,['Kannada'],['Hindi'],False,0.0,1
+single_Hindi_0.wav,single,['Hindi'],['Hindi'],True,0.0,1
+single_Hindi_1.wav,single,['Hindi'],['Hindi'],True,0.0,1
+single_Tamil_0.wav,single,['Tamil'],['Hindi'],False,0.0,1
+single_Tamil_1.wav,single,['Tamil'],['Hindi'],False,0.0,1
+single_Telugu_0.wav,single,['Telugu'],['Hindi'],False,0.0,1
+single_Telugu_1.wav,single,['Telugu'],['Hindi'],False,0.0,1
+single_Marathi_0.wav,single,['Marathi'],['Hindi'],False,0.0,1
+single_Marathi_1.wav,single,['Marathi'],['Hindi'],False,0.0,1
+single_English_0.wav,single,['English'],['Hindi'],False,0.0,1
+single_English_1.wav,single,['English'],['Hindi'],False,0.0,1

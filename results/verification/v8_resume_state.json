@@ -1,0 +1,7 @@
+{
+  "v8": "training_running_restart",
+  "pid": 5096,
+  "shell": "sh_2ac0a988e001Rbs394mGlKsM4v",
+  "fix": "cm index bug when pred==SIL; restarted same run",
+  "out": "experiments/v8_temporal_scratch/train_stdout.log"
+}

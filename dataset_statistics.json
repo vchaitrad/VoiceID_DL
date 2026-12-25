@@ -1,0 +1,58 @@
+{
+  "total_manifest_records": 17413,
+  "total_checked": 17413,
+  "valid": 17413,
+  "bad": 0,
+  "samples_per_language": {
+    "Hindi": 2777,
+    "Kannada": 3489,
+    "Marathi": 4727,
+    "Tamil": 3335,
+    "Telugu": 3085
+  },
+  "samples_per_split": {
+    "test": 3334,
+    "train": 12341,
+    "validation": 1738
+  },
+  "train_per_language": {
+    "Kannada": 2283,
+    "Hindi": 2120,
+    "Tamil": 2367,
+    "Telugu": 2302,
+    "Marathi": 3269
+  },
+  "validation_per_language": {
+    "Kannada": 368,
+    "Hindi": 239,
+    "Tamil": 377,
+    "Telugu": 311,
+    "Marathi": 443
+  },
+  "test_per_language": {
+    "Kannada": 838,
+    "Hindi": 418,
+    "Tamil": 591,
+    "Telugu": 472,
+    "Marathi": 1015
+  },
+  "total_hours": 61.159,
+  "hours_per_language": {
+    "Kannada": 12.757,
+    "Hindi": 8.711,
+    "Tamil": 12.064,
+    "Telugu": 10.259,
+    "Marathi": 17.367
+  },
+  "duration_min": 0.82,
+  "duration_max": 69.72,
+  "duration_mean": 12.644,
+  "duration_median": 12.0,
+  "sample_rates": {
+    "16000": 17413
+  },
+  "quality_sample_n": 500,
+  "quality_mean_rms": 0.0428,
+  "quality_mean_silence_ratio_1e4": 0.06085,
+  "quality_mean_clipping_ratio": 1e-05
+}

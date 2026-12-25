@@ -444,17 +444,153 @@ Inference needs the selected bundle JSON and its checkpoint; raw datasets are no
 
 ```text
 VoiceID_DL/
-├── app/           # Streamlit dashboard, backend services, demo audio
-├── web/           # Starlette server and static frontend
-├── src/           # Preprocessing, features, inference, models/
-├── scripts/       # Data, training and evaluation scripts
-├── experiments/   # Run histories and checkpoints
-├── results/       # Metrics, graphs, verification, selected bundles
-├── data/          # Manifests and feature caches
-├── configs/       # Config files
-├── docs/assets/   # Graphs and screenshots
+│
+├── web/                                    # Main web application
+│   ├── server.py                           # Starlette API
+│   └── static/
+│       ├── index.html                      # Page layout
+│       ├── app.js                          # UI logic and API calls
+│       └── styles.css                      # Styling
+│
+├── app/                                    # Streamlit dashboard
+│   ├── streamlit_app.py                    # Dashboard entry point
+│   ├── services/
+│   │   └── backend.py                      # Shared audio and inference services
+│   └── assets/
+│       ├── logo.svg
+│       └── theme.css
+├── app_v2/                                 # Staging copy of the rebuilt dashboard
+├── app_streamlit_backup/                   # Earlier dashboard backup
+│
+├── src/                                    # Core source code
+│   ├── __init__.py
+│   ├── preprocessing.py                    # Audio preprocessing
+│   ├── adaptive_preprocess.py              # Silence trimming and normalization
+│   ├── adaptive_audio.py                   # Adaptive audio experiment
+│   ├── features.py                         # Feature extraction
+│   ├── augmentation.py                     # Data augmentation
+│   ├── training.py                         # Training loop and early stopping
+│   ├── evaluation.py                       # Metrics and confusion matrix
+│   ├── confidence.py                       # Confidence and ambiguity checks
+│   ├── confusion_resolution.py             # Similar-language handling
+│   ├── inference.py                        # Baseline inference
+│   ├── ecapa_inference.py                  # Earlier 5-language ensemble
+│   ├── voiceid_scratch_inference.py        # Deployed model inference
+│   ├── multilingual.py                     # Segment-level detection
+│   ├── mms_lid.py                          # Pretrained MMS reference
+│   ├── xlsr_head.py                        # XLS-R reference
+│   └── models/
+│       ├── __init__.py
+│       ├── mlp.py
+│       ├── basic_cnn.py
+│       ├── deep_cnn.py
+│       ├── cnn_bilstm.py
+│       ├── cnn_bilstm_attention.py
+│       ├── temporal_cnn_bilstm.py
+│       ├── se_resnet34.py
+│       └── ecapa_tdnn.py                   # Final model
+│
+├── scripts/
+│   │   # Data preparation
+│   ├── prepare_dataset.py
+│   ├── analyze_dataset.py
+│   ├── download_fleurs_en_us_parquet.py
+│   ├── download_fleurs_en_us_tsv.py
+│   ├── inspect_en_us_parquet.py
+│   ├── check_fleurs_english.py
+│   │   # Features and caches
+│   ├── extract_features.py
+│   ├── verify_features.py
+│   ├── merge_shards.py
+│   ├── build_ecapa_features.py
+│   ├── build_english_features.py
+│   ├── build_kathbath_cache.py
+│   ├── build_combined_cache.py
+│   ├── build_six_lang_cache.py
+│   ├── build_multilingual_train_cache.py
+│   │   # Training and tuning
+│   ├── train_model.py
+│   ├── train_se_resnet34.py
+│   ├── train_ecapa.py
+│   ├── train_v8_temporal.py
+│   ├── train_xlsr_head_pilot.py
+│   ├── optuna_tune.py
+│   ├── imbalance_study.py
+│   ├── augmentation_compare.py
+│   │   # Evaluation and diagnostics
+│   ├── evaluate_models.py
+│   ├── eval_architecture_ensemble_val.py
+│   ├── eval_ecapa_ckpt.py
+│   ├── eval_ecapa_ensemble_test.py
+│   ├── eval_ecapa_variants.py
+│   ├── eval_fresh_eval.py
+│   ├── eval_mms_full.py
+│   ├── eval_sixlang_more.py
+│   ├── eval_sixlang_posttrain.py
+│   ├── eval_v8.py
+│   ├── eval_aud_diagnostic.py
+│   ├── eval_aud_diagnostic_v7.py
+│   ├── diagnose_predictions.py
+│   ├── check_se_combined_ckpt.py
+│   ├── test_selected_bundle.py
+│   │   # Model selection, reporting and prediction
+│   ├── calibrate_ecapa_ensemble.py
+│   ├── select_final_scratch_ensemble.py
+│   ├── build_selected_final_eval.py
+│   ├── build_sixlang_bundle.py
+│   ├── clean_se_combined_history.py
+│   ├── generate_results.py
+│   ├── install_dashboard_v2.py
+│   └── predict_audio.py
+│
+├── configs/
+│   └── config.json
+├── data/
+│   └── manifests/
+│       └── fleurs_manifest.csv
+├── experiments/                            # Training logs and histories
+│   ├── mlp/
+│   ├── basic_cnn/
+│   ├── deep_cnn/
+│   ├── cnn_bilstm/
+│   ├── cnn_bilstm_attention/
+│   ├── imbalance/
+│   ├── se_resnet34_scratch/
+│   ├── v8_temporal_scratch/
+│   └── ecapa_tdnn_scratch/
+│       ├── sanity/
+│       ├── full/
+│       ├── v2_regularized/
+│       ├── v3_pilot/
+│       ├── v3_balanced/
+│       ├── v4_kathbath/
+│       ├── v6_sixlang/                     # Final model run
+│       └── v7_segment_multilingual/
+├── results/
+│   ├── metrics/
+│   ├── graphs/
+│   ├── improved/                           # Ensembles and selected bundles
+│   ├── verification/                       # Test and robustness checks
+│   └── history/                            # Prediction history
+├── docs/
+│   └── assets/
+│       ├── architecture/                   # New architecture diagrams
+│       ├── graphs/
+│       └── screenshots/
+│
+├── README.md
 ├── requirements.txt
-└── README.md
+├── .gitignore
+├── FINAL_REPORT.md
+├── IMPLEMENTATION_STATUS.md
+├── TRAINING_PROGRESS.md
+├── VOICEID_VERIFICATION_REPORT.md
+├── dataset_analysis.md
+├── dataset_inventory.csv
+├── dataset_statistics.json
+├── hardware_environment.json
+├── split_manifest.csv
+└── rejected_samples.csv
 ```
 
 ## Limitations and Future Scope
